@@ -51,6 +51,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - avisos clasificados viejos
 - edictos de transferencia de fondo de comercio
 - archivos históricos de la parroquia o del registro civil
+- recetas de cocina manuscritas (el cuaderno de la abuela)
 
 ## Tecnologías
 - IA que entiende fotos

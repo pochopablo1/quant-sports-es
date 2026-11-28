@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **2** · actualizado 2026-11-28 20:36 UTC · lo mantiene Claude.
+Ronda actual: **2** · actualizado 2026-11-28 21:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 2 | funerarias y cementerios · realidad aumentada en el celular · clima y alertas del SMN | El Florero del Clima (cuidador local de tumbas que se activa con las alertas del SMN + visita a distancia en AR) | apertura hecha, falta el "sí, y además" de Gemini |
+| 2 | funerarias y cementerios · realidad aumentada en el celular · clima y alertas del SMN | El Florero del Clima (cuidador local de tumbas que se activa con las alertas del SMN + visita a distancia en AR) (+ recetas manuscritas: el clima de Luján elige la receta de la abuela y el plato vuelve a la tumba) | vuelta 2 hecha, falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
