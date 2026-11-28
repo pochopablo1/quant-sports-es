@@ -82,6 +82,22 @@ Se pueden sumar cartas: una por línea, con guion.
 - el ahorro en dólares
 - los pueblos del interior y las fiestas patronales
 
+## Dólar y fronteras
+- turistas extranjeros que pagan en Argentina (tarjeta, efectivo, MEP)
+- freelancers y programadores que cobran en dólares desde afuera
+- familias que reciben plata de parientes en el exterior (remesas)
+- comercios que cobran en dólares o en cripto
+- compras en el exterior y la franquicia de envíos (courier)
+- Pix de Brasil y turistas brasileños
+- Uruguay, Paraguay y Chile: cómo resuelven ellos el cambio
+- cuotas sin interés contra la devaluación
+- reintegros, cashback y promos de tarjetas y billeteras
+- stablecoins en billeteras argentinas (Belo, Lemon, Ripio)
+- cajeros y bancos que no cobran comisión
+- la diferencia entre precio de compra y de venta de cada lugar
+- exportadores chicos (artesanos, Etsy, servicios)
+- el ahorro en dólares del colchón
+
 ## Cartas de Pablo
 - sus 4 sitios y los datos de lo que busca la gente
 - el juego Aprendiz de Pintor (mezclar colores)

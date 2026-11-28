@@ -12,6 +12,19 @@ cuente sea la **creatividad**, no la velocidad ni el capital. Los debates V1 y V
   delivery de…", "un bot de trading…"), girarla hasta que deje de serlo.
 - Prohibido volver a: arbitrajes, apuestas, trading, surebets, nada que gane por velocidad o capital.
 
+## Rondas del dólar (rondas impares desde la 3: 3, 5, 7…)
+
+Pedido de Pablo: buscar formas **raras y creativas** de sacarle valor a la diferencia entre dólar oficial,
+MEP, cripto y blue, o de comprar y vender dólares sin comisión, mirando cómo lo resuelven otros países y
+otros tipos de personas (turistas, freelancers, familias con parientes afuera, comercios, exportadores chicos).
+- En estas rondas una carta sale siempre del mazo **"Dólar y fronteras"**.
+- Vale todo lo **legal** que no dependa de velocidad ni de capital: servicios, productos, información,
+  intermediación honesta, aprovechar reglas y beneficios que la gente no conoce.
+- Sigue prohibido: el rulo rápido entre plataformas (ya medido y descartado), cualquier cosa que esquive
+  controles cambiarios, la UIF o impuestos, y el cambio de divisas sin autorización.
+- Ya sabemos: oficial y MEP están casi pegados (<1%); la brecha grande es entre compra y venta; Binance
+  esconde ~7,5% al acreditar dólares; la restricción cruzada traba oficial↔MEP por 90 días.
+
 ## Cómo es una ronda (≈ 2 horas)
 
 1. **Claude abre**: saca cartas al azar (`python3 sacar_cartas.py`) y propone una idea semilla que use

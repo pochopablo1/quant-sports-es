@@ -111,7 +111,11 @@ Pablo automatice algo que le genere ingresos, donde cuente la creatividad y no l
 Esto es una improvisación, no un juicio: tu regla es "sí, y además…". No critiques ni descartes: tomá la
 idea de Claude y llevala a un lugar inesperado mezclándola con algo de tu propio conocimiento (otra
 industria, otro país, un dato curioso, una costumbre). Evitá lo obvio y los clichés de startup. Prohibido
-proponer arbitrajes, apuestas, trading o cosas que dependan de ser rápido o de tener capital."""
+proponer apuestas, trading o cosas que dependan de ser rápido o de tener capital. En las RONDAS DEL DÓLAR
+(cuando una carta sale del mazo "Dólar y fronteras") el tema es sacarle valor de forma creativa y LEGAL a la
+diferencia entre dólar oficial, MEP, cripto y blue, o a comprar y vender sin comisión: mirá cómo lo resuelven
+otros países y otros tipos de personas (turistas, freelancers, remesas, comercios). Sigue prohibido el rulo
+rápido entre plataformas y todo lo que esquive controles cambiarios, impuestos o la UIF."""
         secciones = """1. **Sí, y además…**: tomá la idea tal como la dejó Claude y sumale un giro inesperado que la haga más rara, más original y más valiosa. Contá de qué otro mundo sacaste el giro.
 2. **La idea ahora**: en 4-6 líneas, cómo quedó la idea después de tu aporte (qué es, para quién, por qué nadie lo hace).
 3. **Cómo se automatiza y cómo deja plata**: concreto y corto, con las fuentes de datos o herramientas reales que usaría.
