@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **3** · actualizado 2026-11-28 22:36 UTC · lo mantiene Claude.
+Ronda actual: **3** · actualizado 2026-11-28 23:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 3 (dólar) | remesas · los feriados largos · Aprendiz de Pintor (mezclar colores) | La Acuarela de la Remesa (cada remesa es una gota de pintura: lo que se pierde en comisiones y spread la mezcla con gris; semáforo de envíos antes de los feriados largos; cuadro familiar anual impreso) | apertura hecha, falta el "sí, y además…" de Gemini |
+| 3 (dólar) | remesas · los feriados largos · Aprendiz de Pintor (+ fiestas de 15 y casamientos) | El Color del Vestido (ex Acuarela de la Remesa / Rangoli de la Diáspora): colecta familiar como mezcla de colores, un pigmento por pariente, el spread agrisa, el feriado oxida, la meta es el color de la fiesta y el cuadro se imprime como fondo de fotos | vuelta 2 hecha (chequeo: las piezas existen sueltas, la combinación no), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
