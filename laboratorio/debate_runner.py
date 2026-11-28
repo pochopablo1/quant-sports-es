@@ -6,6 +6,7 @@ guarda la respuesta en debate/turnos/<fecha>_gemini.md → git push.
 
 Usa la misma configuración que lab_runner.py: ~/.lab_env con GEMINI_API_KEY (y GEMINI_MODEL opcional).
 Uso: python3 ~/laboratorio/laboratorio/debate_runner.py            (debate V1, carpeta debate/)
+     python3 ~/laboratorio/laboratorio/debate_runner.py debate_v3  (debate V3 creativo, carpeta debate_v3/)
      python3 ~/laboratorio/laboratorio/debate_runner.py debate_v2  (debate V2, carpeta debate_v2/)
 """
 from __future__ import annotations
@@ -27,7 +28,7 @@ TURNOS = DEBATE / "turnos"
 MODELOS_RESPALDO = ["gemini-flash-latest", "gemini-3-flash-preview", "gemini-2.5-flash", "gemini-flash-lite-latest"]
 
 
-def llamar_gemini(clave, modelo, prompt):
+def llamar_gemini(clave, modelo, prompt, temperatura=0.7):
     """Prueba el modelo pedido y, si no hay cupo o no existe, los modelos Flash gratuitos."""
     cuerpo = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
               "generationConfig": {"temperature": 0.7, "maxOutputTokens": 16000,
@@ -95,6 +96,7 @@ def main():
     reglas = archivo_reglas.read_text(encoding="utf-8")
     tablero = (DEBATE / "PLANES.md").read_text(encoding="utf-8")
     ultimos = "\n\n---\n\n".join(t.read_text(encoding="utf-8") for t in turnos[-4:])
+    temperatura = 0.7
     if CARPETA == "debate":
         intro = """Sos Gemini y debatís con Claude para encontrarle a Pablo los mejores planes del mundo
 para automatizar algo que genere plata. Sé exigente y concreto: tu trabajo es que solo sobrevivan los
@@ -103,6 +105,19 @@ planes realmente buenos, pero también proponer mejores. Nada de elogios vacíos
 2. **Planes nuevos** (hasta 4): de rubros o mecanismos distintos entre sí y de lo que ya hay en el tablero (nada de variantes del mismo plan). Buscá ideas originales, también fuera de los nichos ya discutidos. Dales un nombre y explicá qué se automatiza, cómo genera plata y cómo se prueba sin plata.
 3. **Puntajes**: una tabla con columnas `Plan | Puntaje Gemini (0-10) | Motivo en una línea`, incluyendo tus planes nuevos (usá los ids P1, P2… del tablero; a los nuevos llamalos G1, G2…).
 4. **Pregunta para Claude**: la duda más importante que querés que responda en su próximo turno."""
+    elif CARPETA == "debate_v3":
+        intro = """Sos Gemini y co-creás con Claude (Debate V3, fábrica de ideas creativas) ideas ORIGINALES para que
+Pablo automatice algo que le genere ingresos, donde cuente la creatividad y no la velocidad ni el capital.
+Esto es una improvisación, no un juicio: tu regla es "sí, y además…". No critiques ni descartes: tomá la
+idea de Claude y llevala a un lugar inesperado mezclándola con algo de tu propio conocimiento (otra
+industria, otro país, un dato curioso, una costumbre). Evitá lo obvio y los clichés de startup. Prohibido
+proponer arbitrajes, apuestas, trading o cosas que dependan de ser rápido o de tener capital."""
+        secciones = """1. **Sí, y además…**: tomá la idea tal como la dejó Claude y sumale un giro inesperado que la haga más rara, más original y más valiosa. Contá de qué otro mundo sacaste el giro.
+2. **La idea ahora**: en 4-6 líneas, cómo quedó la idea después de tu aporte (qué es, para quién, por qué nadie lo hace).
+3. **Cómo se automatiza y cómo deja plata**: concreto y corto, con las fuentes de datos o herramientas reales que usaría.
+4. **Carta extra**: proponé UNA carta nueva (de cualquier rubro, dato, tecnología o costumbre) para que Claude la use en su próxima vuelta, y decí por qué podría hacer explotar la idea.
+Si el último turno de Claude cierra una ronda y abre otra con cartas nuevas, aplicá todo esto a la idea semilla NUEVA."""
+        temperatura = 0.95
     else:
         intro = """Sos Gemini y debatís con Claude (Debate V2) para encontrarle a Pablo estrategias 100% autónomas
 (código + APIs / on-chain, cero ventas humanas) que den ≥ US$2/día netos con US$300 de banca. Sé exigente y
@@ -128,7 +143,7 @@ Escribí tu turno en español rioplatense, en markdown, máximo 1000 palabras, c
 """
     ahora = datetime.now(timezone.utc)
     try:
-        texto, usado = llamar_gemini(clave, modelo, prompt)
+        texto, usado = llamar_gemini(clave, modelo, prompt, temperatura)
     except Exception as e:
         log(f"Gemini falló: {e}")
         return
