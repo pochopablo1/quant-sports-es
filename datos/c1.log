@@ -19,3 +19,6 @@
 2026-11-28 08:12:35,505 WARNING Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='api.hyperliquid.xyz', port=443): Read timed out. (read timeout=10)")': /info
 2026-11-28 08:12:51,616 WARNING Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='api.hyperliquid.xyz', port=443): Read timed out. (read timeout=10)")': /info
 2026-11-28 12:37:04,474 INFO C1 terminado. Reporte: python reporte.py c1
+2026-11-28 12:45:58,868 INFO Rutas activas: spark-psm-base, felix-feusd-hyperevm
+2026-11-28 12:46:10,024 INFO Rutas activas: spark-psm-base, felix-feusd-hyperevm
+2026-11-28 18:31:13,306 INFO C1 terminado. Reporte: python reporte.py c1
