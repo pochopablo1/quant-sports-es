@@ -49,6 +49,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - calendario de feriados, fiestas patronales y eventos
 - precios del dólar, la nafta y la inflación
 - avisos clasificados viejos
+- edictos de transferencia de fondo de comercio
 
 ## Tecnologías
 - IA que entiende fotos
