@@ -50,6 +50,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - precios del dólar, la nafta y la inflación
 - avisos clasificados viejos
 - edictos de transferencia de fondo de comercio
+- archivos históricos de la parroquia o del registro civil
 
 ## Tecnologías
 - IA que entiende fotos
