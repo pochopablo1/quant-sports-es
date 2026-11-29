@@ -1,18 +1,18 @@
 # Reporte dry-run c14
 
-Período: 27/11 15:44 → 29/11 03:15 (hora AR), 35.5 hs.
-Consultas: 4140 (100% sin errores).
+Período: 27/11 15:44 → 29/11 09:09 (hora AR), 41.4 hs.
+Consultas: 4830 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
 | Condición | Cumple | Valor |
 |---|---|---|
-| P&L neto simulado ≥ US$2.0/día | no | US$1.63/día |
+| P&L neto simulado ≥ US$2.0/día | no | US$1.40/día |
 | ≥ 30% de los cruces en cada dirección | no | lado menor 0% |
-| ≤ 50% del edge en exchanges sin API | no | 95% |
-| Al menos 48 hs de datos | no | 35.5 hs |
+| ≤ 50% del edge en exchanges sin API | no | 96% |
+| Al menos 48 hs de datos | no | 41.4 hs |
 
-- Oportunidades vistas (neto > 0 en algún momento): 526
+- Oportunidades vistas (neto > 0 en algún momento): 544
 - Que cuentan (duraron lo mínimo, con neto mínimo y con API): 7
 - P&L neto simulado total: US$2.42
 - Mediana por operación: US$0.347
