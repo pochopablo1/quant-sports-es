@@ -1,3 +1,3 @@
-2026-11-28 12:46:09,423 INFO Bitso con libro usdt_ars por API: sí
-2026-11-28 12:46:09,423 INFO C14 arrancó: 5.75 hs, cada 30 s. Ctrl+C para cortar.
-2026-11-28 18:31:09,518 INFO C14 terminado. Reporte: python reporte.py c14
+2026-11-28 18:40:56,305 INFO Bitso con libro usdt_ars por API: sí
+2026-11-28 18:40:56,306 INFO C14 arrancó: 5.75 hs, cada 30 s. Ctrl+C para cortar.
+2026-11-29 00:25:56,392 INFO C14 terminado. Reporte: python reporte.py c14
