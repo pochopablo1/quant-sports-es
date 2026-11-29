@@ -85,6 +85,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - el ahorro en dólares
 - los pueblos del interior y las fiestas patronales
 - los puntos de retiro en comercios amigos que no son de logística
+- la recompra garantizada de objetos con historia (el usado que vale más que nuevo)
 
 ## Dólar y fronteras
 - turistas extranjeros que pagan en Argentina (tarjeta, efectivo, MEP)

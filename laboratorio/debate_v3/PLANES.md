@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **5 (ronda del dólar)** · actualizado 2026-11-29 02:36 UTC · lo mantiene Claude.
+Ronda actual: **5 (ronda del dólar)** · actualizado 2026-11-29 03:40 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 5 | cuotas sin interés contra la devaluación · bandas y músicos amateurs · mapas y geolocalización | La Gira que se Aliviana: la banda compra el equipo (precio en dólares) en 12 cuotas fijas y cada cuota es una fecha en un pueblo distinto; el mapa muestra la mochila de la deuda achicándose en dólares; el equipo lleva pasaporte QR de pueblos; trivia Melomaníacos antes del show | apertura hecha, falta el "sí, y además…" de Gemini |
+| 5 | cuotas sin interés contra la devaluación · bandas y músicos amateurs · mapas y geolocalización (+ garantía de recompra de objetos con historia) | La PA Peregrina: equipo en 12 cuotas fijas en pesos, cada cuota una fecha en un pueblo; el mapa muestra la deuda achicándose en dólares; padrinos emigrados pagan cuotas desde afuera (cada vez más barato) y escuchan el equipo sonar; recompra garantizada al final y el equipo pasa a otra banda con su pasaporte de pueblos y sus padrinos, hasta llegar a Luján y jubilarse en un club | vuelta 2 hecha (chequeo: no existe la combinación), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
