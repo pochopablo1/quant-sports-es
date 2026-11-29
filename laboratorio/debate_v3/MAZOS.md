@@ -96,6 +96,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - los objetos aburridos (lo que se compró y quedó guardado en un cajón)
 - la Ficha Limpia de barrio: el aval a cara descubierta de los vecinos que conocen a todo el mundo (audios con nombre, años en la misma casa), sin rastrear datos personales (carta de Gemini)
 - la libreta de almacén: el fiado como red de confianza del barrio, o dado vuelta (lo que el pueblo deja pago para otro), sin publicar deudas de nadie (carta de Gemini)
+- la Herencia Inversa: objetos que los jóvenes no saben usar y los viejos del pueblo sí (mecánicos jubilados, tejedoras, panaderas); el joven trae la cosa y el viejo el cómo (carta de Gemini)
 
 ## Dólar y fronteras
 - turistas extranjeros que pagan en Argentina (tarjeta, efectivo, MEP)
