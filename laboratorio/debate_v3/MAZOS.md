@@ -30,6 +30,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - ligas de fútbol amateur
 - artesanos y emprendedores de Instagram
 - encomiendas y choferes de micros de larga distancia
+- desarmaderos legales y buscadores de repuestos inconseguibles
 
 ## Fuentes de datos públicas
 - Boletín Oficial (nacional, provincial, municipal)
