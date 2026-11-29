@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **7 (Ronda del Dólar)** · actualizado 2026-11-29 06:36 UTC · lo mantiene Claude.
+Ronda actual: **7 (Ronda del Dólar)** · actualizado 2026-11-29 07:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 7 | compras en el exterior y la franquicia de envíos (courier) · correo y newsletters automáticos · inmobiliarias de pueblo (+ invitada: pedacitos de patria) | La Aduanita de la Inmobiliaria: la inmobiliaria del pueblo es punto de retiro de compras del exterior; el bot pregunta la categoría de cada paquete (anónimo) y arma el mapa de lo que el pueblo compra afuera porque acá no lo consigue; newsletter semanal "Lo que llegó al pueblo" con el paquete con historia y el local libre para el comercio que el pueblo ya pide; cálculo honesto de cuánto salió de verdad cada compra afuera | apertura hecha, falta la vuelta 1 de Gemini |
+| 7 | compras en el exterior y la franquicia de envíos (courier) · correo y newsletters automáticos · inmobiliarias de pueblo (+ invitadas: pedacitos de patria, el altillo del que se fue) | El Altillo Espejo de la Aduanita: la inmobiliaria del pueblo es punto de retiro y arma el mapa anónimo de lo que el pueblo compra afuera; cuando vende la casa de alguien que se fue, inventaría el altillo y lo cruza con ese mapa (lo que se pide afuera ya está a tres cuadras); el dueño emigrado decide desde el teléfono qué viaja, qué se vende en el pueblo, qué se dona y qué queda como recuerdo; newsletter del lunes y traductor de reglas del courier; con el mapa cura inquilinos para locales vacíos | vuelta 2 hecha (chequeo: existen piezas, no la combinación), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
