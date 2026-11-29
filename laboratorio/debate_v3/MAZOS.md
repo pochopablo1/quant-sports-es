@@ -101,6 +101,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - la diferencia entre precio de compra y de venta de cada lugar
 - exportadores chicos (artesanos, Etsy, servicios)
 - el ahorro en dólares del colchón
+- la valija ociosa de los viajeros (lo que entra en la franquicia, sin reventa)
 
 ## Cartas de Pablo
 - sus 4 sitios y los datos de lo que busca la gente
