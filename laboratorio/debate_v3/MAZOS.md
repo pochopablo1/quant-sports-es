@@ -120,6 +120,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - el Dólar Encomienda: la diferencia de precio y de disponibilidad entre lo que hay afuera y lo que hay acá, para lo que viaja en la valija de un pariente, declarado y sin reventa (carta de Gemini)
 - el tax-free de los intangibles: la exportación de servicios (Factura E, sin IVA) y los beneficios para turistas extranjeros que casi nadie conoce (carta de Gemini)
 - el Spread de la Nostalgia: la diferencia entre lo que un emigrado paga por un sabor u objeto de su infancia y lo que cuesta hacerlo en un patio de Luján (carta de Gemini)
+- el Padrino de la Luz: los padrinos de las fiestas latinas de afuera apadrinan cada uno una parte y le pagan directo al proveedor de acá (sin colecta, sin que la plata pase por un intermediario) (carta de Gemini)
 
 ## Cartas de Pablo
 - sus 4 sitios y los datos de lo que busca la gente

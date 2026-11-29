@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **15** · actualizado 2026-11-29 22:36 UTC · lo mantiene Claude.
+Ronda actual: **15** · actualizado 2026-11-29 23:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 15 | comercios que cobran en dólares o en cripto · casamientos y fiestas de 15 · Aprendiz de Pintor (+ invitada: el Dólar Nostalgia, gemela del Spread de la Nostalgia) | El Tono con Dueña · el Taller de los Quince que Exporta. Semilla: la quinceañera o la novia de afuera mezcla su tono en un nivel ceremonial de Aprendiz de Pintor; la Fórmula del Tono (proporciones, hex, nombre) sincroniza a velera, tejedora, ceramista y florista de Luján; Registro de Tonos público (nadie más lo encarga en 15 años); las 15 velas en degradé siguiendo el Camino del Color; presupuesto en dólares con precio espejo de la tienda latina de Miami/Madrid; el artesano cobra como exportador (Exporta Simple / Factura E); pieza de aniversario cada año | apertura hecha, falta el "sí, y además" de Gemini |
+| 15 | comercios que cobran en dólares o en cripto · casamientos y fiestas de 15 · Aprendiz de Pintor (+ invitada: el Dólar Nostalgia, gemela del Spread de la Nostalgia) | El Tono con Dueña · el Taller de los Quince que Exporta. Semilla: la quinceañera o la novia de afuera mezcla su tono en un nivel ceremonial de Aprendiz de Pintor; la Fórmula del Tono (proporciones, hex, nombre) sincroniza a velera, tejedora, ceramista y florista de Luján; Registro de Tonos público (nadie más lo encarga en 15 años); las 15 velas en degradé siguiendo el Camino del Color; presupuesto en dólares con precio espejo de la tienda latina de Miami/Madrid; el artesano cobra como exportador (Exporta Simple / Factura E); pieza de aniversario cada año | vuelta 2 hecha (Gemini: terruño botánico, tarjeta de luz para el DJ, lacre de los 30; Claude: paleta del río, padrinos que pagan directo a su taller, madrina del tinte en Luján, herencia del tono, Muestra del Río; chequeo: existe en piezas, no la combinación). Falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
