@@ -105,6 +105,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - exportadores chicos (artesanos, Etsy, servicios)
 - el ahorro en dólares del colchón
 - la valija ociosa de los viajeros (lo que entra en la franquicia, sin reventa)
+- pedacitos de patria: objetos con historia que viajan dentro de la franquicia, declarados y sin reventa (carta de Gemini)
 
 ## Cartas de Pablo
 - sus 4 sitios y los datos de lo que busca la gente
