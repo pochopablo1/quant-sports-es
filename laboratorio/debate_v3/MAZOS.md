@@ -86,6 +86,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - los pueblos del interior y las fiestas patronales
 - los puntos de retiro en comercios amigos que no son de logística
 - la recompra garantizada de objetos con historia (el usado que vale más que nuevo)
+- los objetos aburridos (lo que se compró y quedó guardado en un cajón)
 
 ## Dólar y fronteras
 - turistas extranjeros que pagan en Argentina (tarjeta, efectivo, MEP)
