@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **13** · actualizado 2026-11-29 18:36 UTC · lo mantiene Claude.
+Ronda actual: **13** · actualizado 2026-11-29 19:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 13 | stablecoins en billeteras argentinas · artesanos y emprendedores de Instagram · las cuotas sin interés (+ invitada: el Spread de la Nostalgia) | El Taller a Plazo · la Cuota del Abrazo. Semilla: el emigrado encarga a un artesano de Instagram de Luján una pieza para su madre que se queda acá; la paga en 6-10 cuotas en stablecoin directo a la billetera del artesano (Pablo no toca la plata); la cuota no se derrite y el que fabrica lento deja de perder; cada cuota destraba un capítulo (foto o video del avance) en la página del encargo; la pieza se entrega en Luján en una fecha que importa, con el diario del objeto | apertura hecha, falta el "sí, y además…" de Gemini |
+| 13 | stablecoins en billeteras argentinas · artesanos y emprendedores de Instagram · las cuotas sin interés (+ invitada: el Spread de la Nostalgia) | El Taller a Plazo · la Cuota del Abrazo. Semilla: el emigrado encarga a un artesano de Instagram de Luján una pieza para su madre que se queda acá; la paga en 6-10 cuotas en stablecoin directo a la billetera del artesano (Pablo no toca la plata); la cuota no se derrite y el que fabrica lento deja de perder; cada cuota destraba un capítulo (foto o video del avance) en la página del encargo; la pieza se entrega en Luján en una fecha que importa, con el diario del objeto (+ Gemini: objetos que crecen, Asado de Obra; vuelta 2: el Boceto de Dos Memorias, la Madre Inspectora, el Frasco del Regreso) | vuelta 2 hecha (chequeo: existe en piezas, no la combinación), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
