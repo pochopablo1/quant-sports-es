@@ -1,7 +1,7 @@
 # Reporte dry-run c8
 
-Período: 27/11 15:44 → 29/11 03:20 (hora AR), 35.6 hs.
-Consultas: 4370 (99% sin errores).
+Período: 27/11 15:44 → 29/11 15:05 (hora AR), 47.3 hs.
+Consultas: 4531 (99% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
@@ -10,9 +10,9 @@ Consultas: 4370 (99% sin errores).
 | P&L neto simulado ≥ US$2.0/día | no | US$0.00/día |
 | Ningún grupo aporta > 50% del edge | sí | máx 0% |
 | ≥ 30% de los cruces en cada dirección | no | lado menor 0% |
-| Al menos 48 hs de datos | no | 35.6 hs |
+| Al menos 48 hs de datos | no | 47.3 hs |
 
-- Oportunidades vistas (neto > 0 en algún momento): 11
+- Oportunidades vistas (neto > 0 en algún momento): 23
 - Que cuentan (duraron lo mínimo, con neto mínimo y con API): 0
 - P&L neto simulado total: US$0.00
 - Mediana por operación: –

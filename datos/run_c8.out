@@ -1,25 +1,54 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/quant-sports-es/quant-sports-es/repo/laboratorio/bots_v2/c8_hypercore_evm/dryrun.py", line 178, in <module>
-    main()
-  File "/home/runner/work/quant-sports-es/quant-sports-es/repo/laboratorio/bots_v2/c8_hypercore_evm/dryrun.py", line 119, in main
-    if not es_direccion(d.get(k)) or not cadena.tiene_codigo(d[k]):
-                                         ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/quant-sports-es/quant-sports-es/repo/laboratorio/bots_v2/comun/evm.py", line 77, in tiene_codigo
-    return len(self.w3.eth.get_code(Web3.to_checksum_address(direccion))) > 0
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/web3/eth/eth.py", line 443, in get_code
-    return self._get_code(account, block_identifier)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/web3/module.py", line 106, in caller
-    result = w3.manager.request_blocking(
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/web3/manager.py", line 226, in request_blocking
-    return self.formatted_response(
-           ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/web3/manager.py", line 192, in formatted_response
-    validate_rpc_response_and_raise_if_error(
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/web3/_utils/validation.py", line 399, in validate_rpc_response_and_raise_if_error
-    raise web3_rpc_error
-web3.exceptions.Web3RPCError: {'code': -32005, 'message': 'rate limited'}
+2026-11-29 12:14:48,755 INFO Universo: 341 pares spot/USDC, 186 con contrato en HyperEVM, 15 tras filtros de volumen.
+2026-11-29 12:17:25,348 INFO   hyperswap-v3: 29 pools encontrados.
+2026-11-29 12:20:28,441 INFO   uniswap-v3: 0 pools encontrados.
+2026-11-29 12:20:28,442 INFO Universo: 29 pares token×pool (sin los 5 tokens más líquidos).
+2026-11-29 12:20:28,442 INFO   PURR coin=PURR/USDC hyperswap-v3 pool=0x6166a4f33C70aA927A7058A9000D774d230d54Ae fee=100 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   PURR coin=PURR/USDC hyperswap-v3 pool=0xD6f36dBcc4c429aB67A8132F7Ed19981c1f5406F fee=500 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   PURR coin=PURR/USDC hyperswap-v3 pool=0x07c249fa3902fD243ad0fa58047bE8A3262B7104 fee=3000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   PURR coin=PURR/USDC hyperswap-v3 pool=0x55eBC73BDe03E58ED5E37781809cEf3C49633d3b fee=10000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   PURR coin=PURR/USDC hyperswap-v3 pool=0x69DAc51D891B2aD9aBCB2c95A17012941bDaf50D fee=500 quote=USDT0
+2026-11-29 12:20:28,442 INFO   PURR coin=PURR/USDC hyperswap-v3 pool=0x515516d7DfdF4b89a9E65Af6e9381d82A04c9A3A fee=3000 quote=USDT0
+2026-11-29 12:20:28,442 INFO   PURR coin=PURR/USDC hyperswap-v3 pool=0xE09d8fDD31605f5B13d3f36B4725A2b441c2aDCa fee=10000 quote=USDT0
+2026-11-29 12:20:28,442 INFO   RUB coin=@173 hyperswap-v3 pool=0x0D6052df70D020c6E685CDD21913e5e0Af24f842 fee=100 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   RUB coin=@173 hyperswap-v3 pool=0x0D78e8049a3645a474bFFFa8aD55aFF5DBd6C237 fee=500 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   RUB coin=@173 hyperswap-v3 pool=0x22b5CAFC0eae7847138F627839f7d61F5bD58BC9 fee=3000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   RUB coin=@173 hyperswap-v3 pool=0x0514347372A3E2710736Ca9480011A886EfF645f fee=10000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   RUB coin=@173 hyperswap-v3 pool=0x60389540A73f0e2EBaf7977Da1AA870e8fbe7d4c fee=3000 quote=USDT0
+2026-11-29 12:20:28,442 INFO   RUB coin=@173 hyperswap-v3 pool=0xbd03815A7CecA1c2084fd818A6B1e96E1901452d fee=10000 quote=USDT0
+2026-11-29 12:20:28,442 INFO   USDT0 coin=@166 hyperswap-v3 pool=0x7f63aC9b82905d870071024FA310cF0Ab8A74ad1 fee=100 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   USDT0 coin=@166 hyperswap-v3 pool=0x337b56d87A6185cD46AF3Ac2cDF03CBC37070C30 fee=500 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   USDT0 coin=@166 hyperswap-v3 pool=0x56aBfaf40F5B7464e9cC8cFF1af13863D6914508 fee=3000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   USDT0 coin=@166 hyperswap-v3 pool=0xf40D57783c3359f160D006b9Bc7A2e4311FE6a86 fee=10000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   FEUSD coin=@153 hyperswap-v3 pool=0x56836991cd6c35757346D68C4580d95587259fa8 fee=100 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   FEUSD coin=@153 hyperswap-v3 pool=0x56F432c1DFd3fDa0f68069DC44624700Df3622f0 fee=500 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   FEUSD coin=@153 hyperswap-v3 pool=0xc53F8EA77FaD9a896440675d4E21ABe50F40321f fee=3000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   FEUSD coin=@153 hyperswap-v3 pool=0x21Ccc82Fdc0E92Eaee48b992C2E709F18103fD59 fee=10000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   FEUSD coin=@153 hyperswap-v3 pool=0x7D31b4A859d73532741CF19153cafE2c21ef03C4 fee=100 quote=USDT0
+2026-11-29 12:20:28,442 INFO   FEUSD coin=@153 hyperswap-v3 pool=0x56e17Ff3E2AFC3ff0861AF67A6B5b1D64A6F7F8f fee=500 quote=USDT0
+2026-11-29 12:20:28,442 INFO   FEUSD coin=@153 hyperswap-v3 pool=0x80DD3611EAc192Fe6E6A6344670537431F735cc3 fee=3000 quote=USDT0
+2026-11-29 12:20:28,442 INFO   RAT coin=@157 hyperswap-v3 pool=0xD892FE85fa9ED0f20d5466e8dCcC2e1D871d9404 fee=3000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   RAT coin=@157 hyperswap-v3 pool=0xf085138d492E8827d2B9A61B7a0C3310A924B2b9 fee=10000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   HFUN coin=@1 hyperswap-v3 pool=0x18065C2038380ecd9f895D4344895219C6454011 fee=3000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   HFUN coin=@1 hyperswap-v3 pool=0x03E7f3DD1Efc41780e5fFd78eB65BfD76ac22cCC fee=10000 quote=WHYPE
+2026-11-29 12:20:28,442 INFO   HFUN coin=@1 hyperswap-v3 pool=0xe009c0D2b0EEC6585B814d5f77305843877B7Ff1 fee=10000 quote=USDT0
+2026-11-29 13:21:24,893 INFO Universo: 342 pares spot/USDC, 187 con contrato en HyperEVM, 15 tras filtros de volumen.
+2026-11-29 13:23:40,564 INFO   hyperswap-v3: 30 pools encontrados.
+2026-11-29 13:26:29,635 INFO   uniswap-v3: 0 pools encontrados.
+2026-11-29 14:19:59,404 WARNING Pasada fallida: {'code': -32005, 'message': 'rate limited'}
+2026-11-29 14:22:04,363 INFO Universo: 342 pares spot/USDC, 187 con contrato en HyperEVM, 15 tras filtros de volumen.
+2026-11-29 14:25:06,496 INFO   hyperswap-v3: 28 pools encontrados.
+2026-11-29 14:28:04,928 INFO   uniswap-v3: 0 pools encontrados.
+2026-11-29 14:31:37,890 WARNING Pasada fallida: {'code': -32005, 'message': 'rate limited'}
+2026-11-29 15:22:13,433 INFO Universo: 342 pares spot/USDC, 187 con contrato en HyperEVM, 15 tras filtros de volumen.
+2026-11-29 15:25:12,286 INFO   hyperswap-v3: 28 pools encontrados.
+2026-11-29 15:28:13,041 INFO   uniswap-v3: 0 pools encontrados.
+2026-11-29 16:02:32,725 WARNING Pasada fallida: {'code': -32005, 'message': 'rate limited'}
+2026-11-29 16:23:17,343 INFO Universo: 342 pares spot/USDC, 187 con contrato en HyperEVM, 15 tras filtros de volumen.
+2026-11-29 16:25:38,731 INFO   hyperswap-v3: 27 pools encontrados.
+2026-11-29 16:28:02,578 INFO   uniswap-v3: 0 pools encontrados.
+2026-11-29 16:54:27,539 WARNING Pasada fallida: {'code': -32005, 'message': 'rate limited'}
+2026-11-29 16:54:37,667 WARNING Pasada fallida: {'code': -32005, 'message': 'rate limited'}
+2026-11-29 17:24:06,218 INFO Universo: 342 pares spot/USDC, 187 con contrato en HyperEVM, 15 tras filtros de volumen.
+2026-11-29 17:26:04,521 INFO   hyperswap-v3: 28 pools encontrados.
+2026-11-29 17:29:05,634 INFO   uniswap-v3: 0 pools encontrados.
+2026-11-29 18:05:49,459 INFO C8 terminado. Reporte: python reporte.py c8
