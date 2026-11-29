@@ -31,6 +31,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - artesanos y emprendedores de Instagram
 - encomiendas y choferes de micros de larga distancia
 - desarmaderos legales y buscadores de repuestos inconseguibles
+- excedentes de huerta y cocina de nicho que se venden por el estado de WhatsApp (la "Feria de Platos", carta de Gemini)
 
 ## Fuentes de datos públicas
 - Boletín Oficial (nacional, provincial, municipal)
