@@ -70,6 +70,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - juegos y gamificación
 - NFC y stickers inteligentes
 - calendarios y recordatorios
+- rutas de paseo y comportamiento animal (el "Street View de los olores", carta de Gemini)
 
 ## Particularidades argentinas
 - la inflación y la remarcación de precios

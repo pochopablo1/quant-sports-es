@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **6 (con carta de Pablo)** · actualizado 2026-11-29 04:35 UTC · lo mantiene Claude.
+Ronda actual: **6 (con carta de Pablo)** · actualizado 2026-11-29 05:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 6 | el fútbol como identidad · edictos de transferencia de fondo de comercio · la app de mascotas perdidas (+ invitada: los objetos aburridos) | La Hinchada Rastrillo: la camiseta dormida del cajón se vuelve bandana con QR para el perro; si se pierde, la alerta sale primero a los hinchas de ese club en 2 km (peñas, WhatsApp, altoparlante de la cancha); tabla de perros devueltos por club con premio fair play al rival; los comercios que llegan (edictos) son Garitas de la Hinchada | apertura hecha, falta el "sí, y además…" de Gemini |
+| 6 | el fútbol como identidad · edictos de transferencia de fondo de comercio · la app de mascotas perdidas (+ invitada: los objetos aburridos) | La Hinchada Rastrillo: la camiseta dormida del cajón se vuelve bandana con QR para el perro; si se pierde, la alerta sale primero a los hinchas de ese club en 2 km (peñas, WhatsApp, altoparlante de la cancha); tabla de perros devueltos por club con premio fair play al rival; los comercios que llegan (edictos) son Garitas de la Hinchada · + Custodio del Estandarte (Gemini) · + Silencio de Estadio: fixture como aviso de pirotecnia, paseo dibujado a mano, consigna cantar/callar según temperamento | vuelta 2 hecha, falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
