@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **9** · actualizado 2026-11-29 10:36 UTC · lo mantiene Claude.
+Ronda actual: **9** · actualizado 2026-11-29 11:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 9 | el altillo del que se fue · bots de WhatsApp o Telegram · la app de mascotas perdidas (+ invitada: la canasta de referencia de pueblo) | El Perro que Espera: el perro que se quedó con los padres cuando el dueño emigró; paseador o veterinaria mandan foto, audio y paseo al bot y sale el parte del domingo para el que se fue; la cuota tiene precio en bolsas de alimento (se cobra lo que valgan cada mes, en dólares por tarjeta desde afuera); un buzo del altillo con el olor del dueño queda como kit de búsqueda conectado a la app de mascotas perdidas; álbum del año para el reencuentro; plan Padrino del Perro | apertura hecha, falta la vuelta 1 de Gemini |
+| 9 | el altillo del que se fue · bots de WhatsApp o Telegram · la app de mascotas perdidas (+ invitadas: la canasta de referencia de pueblo, la Ficha Limpia de barrio) | El Perro que Espera · el Puestero del Perro: el perro que se quedó con los padres cuando el dueño emigró lo cuida un puestero del barrio avalado con audios de vecinos conocidos y libreta de sellos; parte del domingo armado por el bot y Acta de Vínculo mensual; cuota en "cabezas" (2 bolsas + paseos + partes) cobrada en dólares por tarjeta y ajustada al precio de la bolsa; buzo del altillo como kit de búsqueda conectado a la app de mascotas perdidas; bolsa solidaria con ticket para el refugio; tropilla de perros y comunidad de dueños afuera | vuelta 2 hecha (chequeo: existe cuidado pagado por la diáspora para personas en Filipinas, no para el perro que se quedó), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
