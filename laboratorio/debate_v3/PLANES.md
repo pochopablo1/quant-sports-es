@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **12** · actualizado 2026-11-29 16:36 UTC · lo mantiene Claude.
+Ronda actual: **12** · actualizado 2026-11-29 17:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 12 | excedentes de huerta y cocina de nicho por el estado de WhatsApp · NFC y stickers inteligentes · PythonAnywhere + GitHub corriendo cosas solas (+ invitada: el Certificado de Supervivencia del Oficio) | El Pregón Silencioso · la Ruta del Afilador. Semilla: el pregón dado vuelta (la casa le avisa al oficio ambulante con un toque en un sticker NFC/QR); cada noche PythonAnywhere arma la ruta cuando una zona llega al mínimo y la anuncia en el estado de WhatsApp; la ruta lleva carga de excedentes de huerta y cocina; el aprendiz suma horas con el maestro y hereda el oficio con la clientela; pasaporte NFC del cuchillo, el colchón o la silla con cada reparación | apertura hecha, falta el "sí, y además" de Gemini |
+| 12 | excedentes de huerta y cocina de nicho por el estado de WhatsApp · NFC y stickers inteligentes · PythonAnywhere + GitHub corriendo cosas solas (+ invitada: el Certificado de Supervivencia del Oficio) | El Pregón Silencioso · la Ruta del Afilador. Semilla: el pregón dado vuelta (la casa le avisa al oficio ambulante con un toque en un sticker NFC/QR); cada noche PythonAnywhere arma la ruta cuando una zona llega al mínimo y la anuncia en el estado de WhatsApp; la ruta lleva carga de excedentes de huerta y cocina; el aprendiz suma horas con el maestro y hereda el oficio con la clientela; pasaporte NFC del cuchillo, el colchón o la silla con cada reparación | vuelta 2 hecha (Polinizadores de Gemini + Pregón con Documento contra los falsos afiladores; chequeo: existe afilado a domicilio con turno afuera, no la ruta por cuadra ni el oficio verificado), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
