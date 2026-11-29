@@ -114,6 +114,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - el altillo del que se fue: las cosas que quedaron en la casa de los padres (inventario, decide el dueño, venta o donación legal) (carta de Gemini)
 - la canasta de referencia de pueblo: el precio de un servicio expresado en un producto local estable (kilos de pan, bolsas de alimento) como unidad de cuenta, cobrado en pesos o dólares por vías legales (la "Caja de Conversión", carta de Gemini)
 - el Dólar Encomienda: la diferencia de precio y de disponibilidad entre lo que hay afuera y lo que hay acá, para lo que viaja en la valija de un pariente, declarado y sin reventa (carta de Gemini)
+- el tax-free de los intangibles: la exportación de servicios (Factura E, sin IVA) y los beneficios para turistas extranjeros que casi nadie conoce (carta de Gemini)
 
 ## Cartas de Pablo
 - sus 4 sitios y los datos de lo que busca la gente

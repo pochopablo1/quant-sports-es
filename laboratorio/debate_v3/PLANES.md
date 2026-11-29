@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **11** · actualizado 2026-11-29 14:36 UTC · lo mantiene Claude.
+Ronda actual: **11** · actualizado 2026-11-29 15:37 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 11 | Pix de Brasil y turistas brasileños · letras y metadatos de canciones · funerarias y cementerios (+ invitada: el Dólar Encomienda) | El Pagador de Promesas de Luján · la Ruta de las Dos Vírgenes del Río: Luján (1630) y Aparecida (1717) como vírgenes hermanas de río para los turistas brasileños; la promesa que un difunto dejó sin cumplir la termina un familiar o un promesero avalado de Luján, ofrecido por funerarias; tarjeta de la canción del difunto armada con metadatos (sin letra); valija de ida y vuelta con objetos de fe declarados y sin reventa; Guía do Câmbio do Romeiro (información, no cambio) y mapa "Pix aceito aqui" de comercios de Luján con proveedor legal; constancia para la parroquia del otro lado | apertura hecha, falta el "sí, y además…" de Gemini |
+| 11 | Pix de Brasil y turistas brasileños · letras y metadatos de canciones · funerarias y cementerios (+ invitada: el Dólar Encomienda) | La Promesa por Promesa · las Dos Vírgenes del Río (antes: El Pagador de Promesas de Luján; Gemini: O Eco das Duas Águas). Vuelta 2: trueque gratis de cintas y medallas en las valijas de turistas de los dos países (sin tierra ni agua), Canción Espejo sin mashup, Factura E como tax-free del servicio exportado, Teléfono del Viento en el video. Semilla: Luján (1630) y Aparecida (1717) como vírgenes hermanas de río para los turistas brasileños; la promesa que un difunto dejó sin cumplir la termina un familiar o un promesero avalado de Luján, ofrecido por funerarias; tarjeta de la canción del difunto armada con metadatos (sin letra); valija de ida y vuelta con objetos de fe declarados y sin reventa; Guía do Câmbio do Romeiro (información, no cambio) y mapa "Pix aceito aqui" de comercios de Luján con proveedor legal; constancia para la parroquia del otro lado | vuelta 2 hecha (chequeo: existe la peregrinación por encargo afuera, no la Promesa por Promesa), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
