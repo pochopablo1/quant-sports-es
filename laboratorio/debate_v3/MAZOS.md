@@ -92,6 +92,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - el certificado de supervivencia: el papel que prueba que algo resistió una crisis, un clima extremo o el paso del tiempo (carta de Gemini)
 - los objetos aburridos (lo que se compró y quedó guardado en un cajón)
 - la Ficha Limpia de barrio: el aval a cara descubierta de los vecinos que conocen a todo el mundo (audios con nombre, años en la misma casa), sin rastrear datos personales (carta de Gemini)
+- la libreta de almacén: el fiado como red de confianza del barrio, o dado vuelta (lo que el pueblo deja pago para otro), sin publicar deudas de nadie (carta de Gemini)
 
 ## Dólar y fronteras
 - turistas extranjeros que pagan en Argentina (tarjeta, efectivo, MEP)
