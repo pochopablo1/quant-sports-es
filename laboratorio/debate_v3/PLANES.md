@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **8** · actualizado 2026-11-29 08:36 UTC · lo mantiene Claude.
+Ronda actual: **8** · actualizado 2026-11-29 09:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 8 | la recompra garantizada de objetos con historia · clima y alertas del SMN · generación automática de páginas web (SEO) (+ invitada: la Feria de Platos) | Añadas del Cielo: la alerta del SMN avisa a los huerteros que cosechen antes del granizo; las cocineras registradas convierten el excedente en una edición limitada con nombre de tormenta que sale por estado de WhatsApp; el frasco con QR se recompra siempre y vuelve sumando tormentas (vale más que nuevo); una página SEO por tormenta y por frasco arma el almanaque del clima del pueblo en conservas; suscripción "Abonado al Cielo" y Fiesta de la Añada | apertura hecha, falta la vuelta 1 de Gemini |
+| 8 | la recompra garantizada de objetos con historia · clima y alertas del SMN · generación automática de páginas web (SEO) (+ invitada: la Feria de Platos) | Añadas del Cielo: la alerta del SMN avisa a los huerteros que cosechen antes del granizo; las cocineras registradas convierten el excedente en una edición limitada con nombre de tormenta que sale por estado de WhatsApp; el frasco con QR se recompra siempre y vuelve sumando tormentas (vale más que nuevo); una página SEO por tormenta y por frasco arma el almanaque del clima del pueblo en conservas; suscripción "Abonado al Cielo" y Fiesta de la Añada. Vuelta 1 (Gemini): Kintsugi de huerta, pedigrí del frasco, barómetro de alacena. Vuelta 2 (Claude, + Certificado de Supervivencia): Registro Civil de las Tormentas, acta pública por tanda con barograma y foto de cicatrices, libreta del frasco, rareza en vez de precio dinámico. Chequeo: la fruta granizada "heroína" existe afuera (Hailstorm Heroes, Australia), no en Argentina; la combinación no existe | vuelta 2 hecha, falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
