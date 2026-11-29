@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **4** · actualizado 2026-11-29 00:35 UTC · lo mantiene Claude.
+Ronda actual: **4** · actualizado 2026-11-29 01:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 4 | bots de WhatsApp o Telegram · talleres mecánicos · las cuotas sin interés (comodín: desarmaderos) | La Despensa del Auto: el auto escribe por WhatsApp con personalidad propia, pide sus repuestos antes de necesitarlos, el dueño los compra hoy en cuotas sin interés y quedan en el estante del taller con su patente | apertura hecha, falta el "sí, y además" de Gemini |
+| 4 | bots de WhatsApp o Telegram · talleres mecánicos · las cuotas sin interés (comodín: desarmaderos; extra: puntos de retiro en comercios amigos) | La Familia de los Gol: autos que hablan por WhatsApp, se escuchan entre primos del mismo modelo (audio del motor), compran hoy en cuotas lo que van a necesitar y lo guardan en estantes del taller o de comercios del barrio; al irse al desarmadero legal donan sus piezas a la familia | vuelta 2 hecha (chequeo: no existe la combinación), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
