@@ -109,6 +109,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - la valija ociosa de los viajeros (lo que entra en la franquicia, sin reventa)
 - pedacitos de patria: objetos con historia que viajan dentro de la franquicia, declarados y sin reventa (carta de Gemini)
 - el altillo del que se fue: las cosas que quedaron en la casa de los padres (inventario, decide el dueño, venta o donación legal) (carta de Gemini)
+- la canasta de referencia de pueblo: el precio de un servicio expresado en un producto local estable (kilos de pan, bolsas de alimento) como unidad de cuenta, cobrado en pesos o dólares por vías legales (la "Caja de Conversión", carta de Gemini)
 
 ## Cartas de Pablo
 - sus 4 sitios y los datos de lo que busca la gente
