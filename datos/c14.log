@@ -44,3 +44,12 @@
 2026-11-30 06:01:20,449 INFO Bitso con libro usdt_ars por API: sí
 2026-11-30 06:01:20,450 INFO C14 arrancó: 5.75 hs, cada 30 s. Ctrl+C para cortar.
 2026-11-30 11:46:20,534 INFO C14 terminado. Reporte: python reporte.py c14
+2026-11-30 11:51:43,460 INFO Bitso con libro usdt_ars por API: sí
+2026-11-30 11:55:50,553 INFO Bitso con libro usdt_ars por API: sí
+2026-11-30 11:55:50,554 INFO C14 arrancó: 5.75 hs, cada 30 s. Ctrl+C para cortar.
+2026-11-30 14:20:50,606 WARNING Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /api/usdt/ars/20
+2026-11-30 14:45:50,630 WARNING Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /api/usdt/ars/20
+2026-11-30 15:31:50,620 WARNING Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /api/usdt/ars/20
+2026-11-30 16:00:20,630 WARNING Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /api/usdt/ars/20
+2026-11-30 16:06:20,728 WARNING Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /api/usdt/ars/20
+2026-11-30 17:40:50,647 INFO C14 terminado. Reporte: python reporte.py c14
