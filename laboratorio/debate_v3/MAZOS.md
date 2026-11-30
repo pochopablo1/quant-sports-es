@@ -77,6 +77,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - calendarios y recordatorios
 - rutas de paseo y comportamiento animal (el "Street View de los olores", carta de Gemini)
 - IA que reconstruye recuerdos borrosos a partir de relatos por WhatsApp (la "IA de los Sueños de la Madre", carta de Gemini)
+- el QR en la lápida: el cementerio como red social entre dos pueblos o dos generaciones; o dado vuelta, la chapita del collar que dice quién es y adónde vuelve (carta de Gemini)
 
 ## Particularidades argentinas
 - la inflación y la remarcación de precios
