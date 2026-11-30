@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **19** · actualizado 2026-11-30 06:37 UTC · lo mantiene Claude.
+Ronda actual: **19** · actualizado 2026-11-30 07:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 19 | el altillo del que se fue · el fútbol como identidad · turismo rural y estancias (+ invitada: el Dólar Abuelo) | La Platea del Altillo · el Relato del Viejo. Semilla: las cosas de fútbol del altillo del hijo que emigró se fichan como Plantel del Altillo (titular, transferido o cedido a préstamo, decide el dueño); peña de domingo en una estancia para los abuelos con hijos afuera, con los objetos cedidos colgados con QR; el abuelo relata el partido por audios y el bot le arma al hijo el partido contado por su viejo; la Fe de Vida de la jubilación italiana/española como Partido de la Vida (patronatos) e información de dónde cobrarla sin comisión; lo transferido paga el abono de temporada del abuelo | apertura hecha, falta el "sí, y además" de Gemini |
+| 19 | el altillo del que se fue · el fútbol como identidad · turismo rural y estancias (+ invitada: el Dólar Abuelo) | La Platea del Altillo · el Relato del Viejo. Semilla: las cosas de fútbol del altillo del hijo que emigró se fichan como Plantel del Altillo (titular, transferido o cedido a préstamo, decide el dueño); peña de domingo en una estancia para los abuelos con hijos afuera, con los objetos cedidos colgados con QR; el abuelo relata el partido por audios y el bot le arma al hijo el partido contado por su viejo; la Fe de Vida de la jubilación italiana/española como Partido de la Vida (patronatos) e información de dónde cobrarla sin comisión; lo transferido paga el abono de temporada del abuelo | vuelta 2 hecha (VAR de la Memoria, Inferiores del Plantel con el Acta Titular como información, Clásico de los Pueblos, pago directo a la estancia; chequeo: existe afuera en piezas, ej. Sporting Memories en el Reino Unido), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 

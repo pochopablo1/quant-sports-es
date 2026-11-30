@@ -103,6 +103,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - la Herencia Inversa: objetos que los jóvenes no saben usar y los viejos del pueblo sí (mecánicos jubilados, tejedoras, panaderas); el joven trae la cosa y el viejo el cómo (carta de Gemini)
 - el Pagaré de Salmuera: lo que madura despacio con fecha (quesos, conservas, licores, maderas estacionadas); vale por el tiempo que esperó, sin prometer rendimiento (carta de Gemini)
 - la Mancha de Humedad: la pareidolia del pueblo (manchas, nubes, barro, tinta corrida) leída como señal; una IA que "ve" formas en fotos y las cuenta como juego, sin prometer nada (carta de Gemini)
+- el Árbitro de las Dobles Ciudadanías: los papeles viejos del altillo (libretas, cartas del barco, actas) como archivo familiar; se fichan, se cuentan y, solo como información, se marca si sirven para un trámite y se deriva al patronato o consulado, sin prometer ciudadanía (carta de Gemini)
 
 ## Dólar y fronteras
 - turistas extranjeros que pagan en Argentina (tarjeta, efectivo, MEP)
