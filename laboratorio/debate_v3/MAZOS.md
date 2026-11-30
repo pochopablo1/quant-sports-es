@@ -127,6 +127,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - el tax-free de los intangibles: la exportación de servicios (Factura E, sin IVA) y los beneficios para turistas extranjeros que casi nadie conoce (carta de Gemini)
 - el Spread de la Nostalgia: la diferencia entre lo que un emigrado paga por un sabor u objeto de su infancia y lo que cuesta hacerlo en un patio de Luján (carta de Gemini)
 - el Padrino de la Luz: los padrinos de las fiestas latinas de afuera apadrinan cada uno una parte y le pagan directo al proveedor de acá (sin colecta, sin que la plata pase por un intermediario) (carta de Gemini)
+- el Dólar Abuelo: las jubilaciones del exterior (Italia, España) que cobran los abuelos de acá y la Fe de Vida anual como fecha y como sensor, sin que el abuelo tenga que entender de exchanges ni de MEP (carta de Gemini)
 
 ## Cartas de Pablo
 - sus 4 sitios y los datos de lo que busca la gente
