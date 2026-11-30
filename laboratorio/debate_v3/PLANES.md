@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **16** · actualizado 2026-11-30 00:36 UTC · lo mantiene Claude.
+Ronda actual: **16** · actualizado 2026-11-30 01:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 16 | resultados y fixtures de ligas deportivas · la Ficha Limpia de barrio · veterinarias (+ invitada: el Pagaré de Salmuera) | La Corteza del Campeonato · el Queso que Juega el Torneo. Semilla: cada club de la liga amateur siembra una horma en la fecha 1; cada lunes el fixture le dice al afinador qué hacer (ganó: pimentón por gol; perdió: ceniza como el Morbier; empató: hierbas del pago); la corteza termina siendo el estrato del campeonato y se corta en la cena de fin de año; Afinador con Ficha Limpia y Veedor del Rival; tambo con sanidad firmada por la veterinaria rural y la agroveterinaria como vitrina semanal; cuñas reservadas en la fecha 1 a precio de fecha 1 (preventa, no inversión); página y QR por horma | apertura hecha. Falta la vuelta de Gemini |
+| 16 | resultados y fixtures de ligas deportivas · la Ficha Limpia de barrio · veterinarias (+ invitada: el Pagaré de Salmuera) | La Corteza del Campeonato · el Queso que Juega el Torneo. Semilla: cada club de la liga amateur siembra una horma en la fecha 1; cada lunes el fixture le dice al afinador qué hacer (ganó: pimentón por gol; perdió: ceniza como el Morbier; empató: hierbas del pago); la corteza termina siendo el estrato del campeonato y se corta en la cena de fin de año; Afinador con Ficha Limpia y Veedor del Rival; tambo con sanidad firmada por la veterinaria rural y la agroveterinaria como vitrina semanal; cuñas reservadas en la fecha 1 a precio de fecha 1 (preventa, no inversión); página y QR por horma | vuelta 2 hecha (Gemini sumó la Vaca Titular con Draft y Carnet de Jugadora, Salmuera de Lágrimas, Baño de Gloria, Kintsugi del Empate y Derecho de Picada; Claude sumó el Pluviómetro de la Cancha, la Tribuna en la Cava, la Libreta de la Titular y la Cuña del Rival). Chequeo: existe en piezas, no la combinación. Falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
