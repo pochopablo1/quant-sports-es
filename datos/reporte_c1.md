@@ -1,7 +1,7 @@
 # Reporte dry-run c1
 
-Período: 27/11 15:44 → 29/11 15:00 (hora AR), 47.3 hs.
-Consultas: 26604 (100% sin errores).
+Período: 27/11 15:44 → 29/11 20:56 (hora AR), 53.2 hs.
+Consultas: 29140 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
@@ -9,7 +9,6 @@ Consultas: 26604 (100% sin errores).
 |---|---|---|
 | P&L neto simulado ≥ US$2.0/día | no | US$0.00/día |
 | Ningún grupo aporta > 80% del edge | sí | máx 0% |
-| Al menos 48 hs de datos | no | 47.3 hs |
 
 - Oportunidades vistas (neto > 0 en algún momento): 0
 - Que cuentan (duraron lo mínimo, con neto mínimo y con API): 0
