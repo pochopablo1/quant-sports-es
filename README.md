@@ -1,23 +1,23 @@
 # Dry-runs V2 · último reporte
 
-Actualizado: 2026-11-30 17:40 UTC · fin de la ventana: 2026-11-30T21:00:00Z
+Actualizado: 2026-11-30 23:35 UTC · fin de la ventana: 2026-11-30T21:00:00Z
 
 ---
 
 # Reporte dry-run c14
 
-Período: 27/11 15:44 → 30/11 14:40 (hora AR), 70.9 hs.
-Consultas: 8280 (100% sin errores).
+Período: 27/11 15:44 → 30/11 20:29 (hora AR), 76.8 hs.
+Consultas: 8970 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
 | Condición | Cumple | Valor |
 |---|---|---|
-| P&L neto simulado ≥ US$2.0/día | sí | US$2.61/día |
+| P&L neto simulado ≥ US$2.0/día | sí | US$2.41/día |
 | ≥ 30% de los cruces en cada dirección | no | lado menor 0% |
 | ≤ 50% del edge en exchanges sin API | no | 98% |
 
-- Oportunidades vistas (neto > 0 en algún momento): 900
+- Oportunidades vistas (neto > 0 en algún momento): 1000
 - Que cuentan (duraron lo mínimo, con neto mínimo y con API): 20
 - P&L neto simulado total: US$7.71
 - Mediana por operación: US$0.362
@@ -52,8 +52,8 @@ _Dry-run en modo lectura: no se operó. Un PASA habilita a pensar en plata real 
 
 # Reporte dry-run c8
 
-Período: 27/11 15:44 → 30/11 08:51 (hora AR), 65.1 hs.
-Consultas: 4960 (99% sin errores).
+Período: 27/11 15:44 → 30/11 20:35 (hora AR), 76.8 hs.
+Consultas: 5127 (99% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
@@ -63,7 +63,7 @@ Consultas: 4960 (99% sin errores).
 | Ningún grupo aporta > 50% del edge | sí | máx 0% |
 | ≥ 30% de los cruces en cada dirección | no | lado menor 0% |
 
-- Oportunidades vistas (neto > 0 en algún momento): 90
+- Oportunidades vistas (neto > 0 en algún momento): 108
 - Que cuentan (duraron lo mínimo, con neto mínimo y con API): 0
 - P&L neto simulado total: US$0.00
 - Mediana por operación: –
@@ -90,8 +90,8 @@ _Dry-run en modo lectura: no se operó. Un PASA habilita a pensar en plata real 
 
 # Reporte dry-run c1
 
-Período: 27/11 15:44 → 30/11 14:40 (hora AR), 70.9 hs.
-Consultas: 37756 (100% sin errores).
+Período: 27/11 15:44 → 30/11 20:30 (hora AR), 76.8 hs.
+Consultas: 40227 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
