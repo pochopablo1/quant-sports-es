@@ -131,6 +131,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - el Spread de la Nostalgia: la diferencia entre lo que un emigrado paga por un sabor u objeto de su infancia y lo que cuesta hacerlo en un patio de Luján (carta de Gemini)
 - el Padrino de la Luz: los padrinos de las fiestas latinas de afuera apadrinan cada uno una parte y le pagan directo al proveedor de acá (sin colecta, sin que la plata pase por un intermediario) (carta de Gemini)
 - el Dólar Abuelo: las jubilaciones del exterior (Italia, España) que cobran los abuelos de acá y la Fe de Vida anual como fecha y como sensor, sin que el abuelo tenga que entender de exchanges ni de MEP (carta de Gemini)
+- la Aduana de las Recetas: la receta de la abuela de afuera (en audio) traducida a los ingredientes, el agua y la altura de acá, y corregida por ella a distancia (el "Traductor de Alacenas", carta de Gemini)
 
 ## Cartas de Pablo
 - sus 4 sitios y los datos de lo que busca la gente

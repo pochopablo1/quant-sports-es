@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **21** · actualizado 2026-11-30 10:36 UTC · lo mantiene Claude.
+Ronda actual: **21** · actualizado 2026-11-30 11:35 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 21 | pedacitos de patria · huerteros y viveros · PythonAnywhere + GitHub corriendo cosas solas (+ invitada: el Dólar Encomienda) | El Surco de Patria · las Plantas Gemelas: inmigrantes de la zona (Venezuela, Bolivia, Perú, Paraguay) reservan antes de la siembra un surco del sabor que no se consigue (ají dulce, huacatay, locoto) en una quinta de Luján, con semilla que ya está en Argentina; plantín con QR gemelo de la planta del pariente allá, comparados por foto; la valija se libera para el objeto de verdad, estrenado en el Fogón del Surco; avisos y página SEO automáticos; el pariente de afuera paga el surco directo a la quinta | apertura hecha; falta el "sí, y además" de Gemini |
+| 21 | pedacitos de patria · huerteros y viveros · PythonAnywhere + GitHub corriendo cosas solas (+ invitada: el Dólar Encomienda) | El Surco de Patria · las Plantas Gemelas: inmigrantes de la zona (Venezuela, Bolivia, Perú, Paraguay) reservan antes de la siembra un surco del sabor que no se consigue (ají dulce, huacatay, locoto) en una quinta de Luján, con semilla que ya está en Argentina; plantín con QR gemelo de la planta del pariente allá, comparados por foto; la valija se libera para el objeto de verdad, estrenado en el Fogón del Surco; avisos y página SEO automáticos; el pariente de afuera paga el surco directo a la quinta | Gemini sumó el Pagaré de Sabor (cedible al mismo precio), el Espejo Climático y el Oráculo de Siembra; Claude sumó la Receta con Visa (Aduana de las Recetas + Prueba de la Abuela) y el chequeo: existe afuera (CSA culturalmente específico en EE.UU.), no en Argentina; falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
