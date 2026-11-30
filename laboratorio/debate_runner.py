@@ -8,6 +8,7 @@ Usa la misma configuración que lab_runner.py: ~/.lab_env con GEMINI_API_KEY (y 
 Uso: python3 ~/laboratorio/laboratorio/debate_runner.py            (debate V1, carpeta debate/)
      python3 ~/laboratorio/laboratorio/debate_runner.py debate_v3  (debate V3 creativo, carpeta debate_v3/)
      python3 ~/laboratorio/laboratorio/debate_runner.py debate_v2  (debate V2, carpeta debate_v2/)
+     python3 ~/laboratorio/laboratorio/debate_runner.py debate_v4  (debate V4 máquinas que facturan solas, carpeta debate_v4/)
 """
 from __future__ import annotations
 
@@ -122,6 +123,21 @@ rápido entre plataformas y todo lo que esquive controles cambiarios, impuestos 
 4. **Carta extra**: proponé UNA carta nueva (de cualquier rubro, dato, tecnología o costumbre) para que Claude la use en su próxima vuelta, y decí por qué podría hacer explotar la idea.
 Si el último turno de Claude cierra una ronda y abre otra con cartas nuevas, aplicá todo esto a la idea semilla NUEVA."""
         temperatura = 0.95
+    elif CARPETA == "debate_v4":
+        intro = """Sos Gemini y co-creás con Claude (Debate V4, máquinas que facturan solas) ideas NUEVAS de productos
+DIGITALES que Pablo construye una vez, hace crecer y después consiguen usuarios y cobran SOLOS, sin nadie en el
+medio (nada de comercios, talleres, quintas ni Pablo atendiendo). Prohibido proponer mejoras de lo que Pablo ya
+tiene (AutosHoy, MotosUsadas, MiamiRealtyHub, OrlandoRealtyHub, Aprendiz de Pintor, Melomaníacos, la app de
+mascotas perdidas). Prohibido apuestas, trading, arbitraje y contenido de relleno hecho con IA en masa. Tu regla
+es "sí, y además…": tomá la idea de Claude y llevala a un lugar más original, sumando algo de otro país, otra
+industria o un dato curioso. Sé concreto con números: Pablo quiere ver la cuenta de los US$20/día."""
+        secciones = """1. **Sí, y además…**: tomá la idea tal como la dejó Claude y sumale un giro inesperado que la haga más original y más autónoma. Contá de qué otro mundo sacaste el giro.
+2. **La idea ahora**: en 4-6 líneas, qué es, para quién, cómo consigue usuarios sola y por qué nadie lo hace así.
+3. **Cómo se automatiza de punta a punta**: datos, herramientas y servicios reales (preferí gratis: PythonAnywhere, GitHub Pages, APIs abiertas), y qué tendría que hacer Pablo una sola vez.
+4. **La cuenta de los US$20/día**: una tablita con supuestos explícitos (visitas o usuarios por mes, RPM o conversión, precio) y cuánta audiencia hace falta. Si con publicidad sola no da, decilo y proponé otra forma de cobrar.
+5. **Primera versión**: horas de Pablo y costo.
+Si el último turno de Claude cierra una ronda y abre otra con cartas nuevas, aplicá todo esto a la idea semilla NUEVA."""
+        temperatura = 0.9
     else:
         intro = """Sos Gemini y debatís con Claude (Debate V2) para encontrarle a Pablo estrategias 100% autónomas
 (código + APIs / on-chain, cero ventas humanas) que den ≥ US$2/día netos con US$300 de banca. Sé exigente y
