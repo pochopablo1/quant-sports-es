@@ -1,27 +1,27 @@
 # Dry-runs V2 · último reporte
 
-Actualizado: 2026-11-30 00:01 UTC · fin de la ventana: 2026-11-30T21:00:00Z
+Actualizado: 2026-11-30 05:57 UTC · fin de la ventana: 2026-11-30T21:00:00Z
 
 ---
 
 # Reporte dry-run c14
 
-Período: 27/11 15:44 → 29/11 20:54 (hora AR), 53.2 hs.
-Consultas: 6210 (100% sin errores).
+Período: 27/11 15:44 → 30/11 02:50 (hora AR), 59.1 hs.
+Consultas: 6900 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
 | Condición | Cumple | Valor |
 |---|---|---|
-| P&L neto simulado ≥ US$2.0/día | no | US$1.98/día |
+| P&L neto simulado ≥ US$2.0/día | sí | US$2.54/día |
 | ≥ 30% de los cruces en cada dirección | no | lado menor 0% |
-| ≤ 50% del edge en exchanges sin API | no | 94% |
+| ≤ 50% del edge en exchanges sin API | no | 92% |
 
-- Oportunidades vistas (neto > 0 en algún momento): 714
-- Que cuentan (duraron lo mínimo, con neto mínimo y con API): 12
-- P&L neto simulado total: US$4.38
-- Mediana por operación: US$0.353
-- Duración mediana de las que cuentan: 2010 s
+- Oportunidades vistas (neto > 0 en algún momento): 768
+- Que cuentan (duraron lo mínimo, con neto mínimo y con API): 17
+- P&L neto simulado total: US$6.25
+- Mediana por operación: US$0.351
+- Duración mediana de las que cuentan: 810 s
 
 ## P&L por día (AR)
 
@@ -29,19 +29,19 @@ Consultas: 6210 (100% sin errores).
 |---|---|
 | 2026-11-27 | 1.02 |
 | 2026-11-28 | 1.40 |
-| 2026-11-29 | 1.96 |
+| 2026-11-29 | 3.83 |
 
 ## Top grupos
 
 | Grupo | US$ |
 |---|---|
-| binance-ripioexchange | 3.32 |
-| binance-bitso | 1.06 |
+| binance-ripioexchange | 4.15 |
+| binance-bitso | 2.10 |
 
 ## Direcciones
 
-- ripioexchange->binance: 9
-- bitso->binance: 3
+- ripioexchange->binance: 11
+- bitso->binance: 6
 
 _Dry-run en modo lectura: no se operó. Un PASA habilita a pensar en plata real con tickets chicos, no la garantiza._
 
@@ -51,8 +51,8 @@ _Dry-run en modo lectura: no se operó. Un PASA habilita a pensar en plata real 
 
 # Reporte dry-run c8
 
-Período: 27/11 15:44 → 29/11 21:01 (hora AR), 53.3 hs.
-Consultas: 4671 (99% sin errores).
+Período: 27/11 15:44 → 30/11 02:57 (hora AR), 59.2 hs.
+Consultas: 4804 (99% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
@@ -62,7 +62,7 @@ Consultas: 4671 (99% sin errores).
 | Ningún grupo aporta > 50% del edge | sí | máx 0% |
 | ≥ 30% de los cruces en cada dirección | no | lado menor 0% |
 
-- Oportunidades vistas (neto > 0 en algún momento): 41
+- Oportunidades vistas (neto > 0 en algún momento): 76
 - Que cuentan (duraron lo mínimo, con neto mínimo y con API): 0
 - P&L neto simulado total: US$0.00
 - Mediana por operación: –
@@ -89,8 +89,8 @@ _Dry-run en modo lectura: no se operó. Un PASA habilita a pensar en plata real 
 
 # Reporte dry-run c1
 
-Período: 27/11 15:44 → 29/11 20:56 (hora AR), 53.2 hs.
-Consultas: 29140 (100% sin errores).
+Período: 27/11 15:44 → 30/11 02:51 (hora AR), 59.1 hs.
+Consultas: 31730 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
