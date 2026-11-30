@@ -1,23 +1,23 @@
 # Dry-runs V2 · último reporte
 
-Actualizado: 2026-11-30 05:57 UTC · fin de la ventana: 2026-11-30T21:00:00Z
+Actualizado: 2026-11-30 11:51 UTC · fin de la ventana: 2026-11-30T21:00:00Z
 
 ---
 
 # Reporte dry-run c14
 
-Período: 27/11 15:44 → 30/11 02:50 (hora AR), 59.1 hs.
-Consultas: 6900 (100% sin errores).
+Período: 27/11 15:44 → 30/11 08:45 (hora AR), 65.0 hs.
+Consultas: 7590 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
 | Condición | Cumple | Valor |
 |---|---|---|
-| P&L neto simulado ≥ US$2.0/día | sí | US$2.54/día |
+| P&L neto simulado ≥ US$2.0/día | sí | US$2.31/día |
 | ≥ 30% de los cruces en cada dirección | no | lado menor 0% |
-| ≤ 50% del edge en exchanges sin API | no | 92% |
+| ≤ 50% del edge en exchanges sin API | no | 98% |
 
-- Oportunidades vistas (neto > 0 en algún momento): 768
+- Oportunidades vistas (neto > 0 en algún momento): 816
 - Que cuentan (duraron lo mínimo, con neto mínimo y con API): 17
 - P&L neto simulado total: US$6.25
 - Mediana por operación: US$0.351
@@ -51,8 +51,8 @@ _Dry-run en modo lectura: no se operó. Un PASA habilita a pensar en plata real 
 
 # Reporte dry-run c8
 
-Período: 27/11 15:44 → 30/11 02:57 (hora AR), 59.2 hs.
-Consultas: 4804 (99% sin errores).
+Período: 27/11 15:44 → 30/11 08:51 (hora AR), 65.1 hs.
+Consultas: 4960 (99% sin errores).
 
 **Veredicto: ❌ NO PASA**
 
@@ -62,7 +62,7 @@ Consultas: 4804 (99% sin errores).
 | Ningún grupo aporta > 50% del edge | sí | máx 0% |
 | ≥ 30% de los cruces en cada dirección | no | lado menor 0% |
 
-- Oportunidades vistas (neto > 0 en algún momento): 76
+- Oportunidades vistas (neto > 0 en algún momento): 90
 - Que cuentan (duraron lo mínimo, con neto mínimo y con API): 0
 - P&L neto simulado total: US$0.00
 - Mediana por operación: –
@@ -89,8 +89,8 @@ _Dry-run en modo lectura: no se operó. Un PASA habilita a pensar en plata real 
 
 # Reporte dry-run c1
 
-Período: 27/11 15:44 → 30/11 02:51 (hora AR), 59.1 hs.
-Consultas: 31730 (100% sin errores).
+Período: 27/11 15:44 → 30/11 08:46 (hora AR), 65.0 hs.
+Consultas: 34281 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 

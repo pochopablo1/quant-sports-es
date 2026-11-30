@@ -40,3 +40,6 @@
 2026-11-30 00:05:55,480 INFO Rutas activas: spark-psm-base, felix-feusd-hyperevm
 2026-11-30 00:06:03,083 INFO Rutas activas: spark-psm-base, felix-feusd-hyperevm
 2026-11-30 05:51:04,923 INFO C1 terminado. Reporte: python reporte.py c1
+2026-11-30 06:01:10,176 INFO Rutas activas: spark-psm-base, felix-feusd-hyperevm
+2026-11-30 06:01:20,957 INFO Rutas activas: spark-psm-base, felix-feusd-hyperevm
+2026-11-30 11:46:21,141 INFO C1 terminado. Reporte: python reporte.py c1

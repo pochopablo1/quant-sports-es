@@ -1,7 +1,7 @@
 # Reporte dry-run c1
 
-Período: 27/11 15:44 → 30/11 02:51 (hora AR), 59.1 hs.
-Consultas: 31730 (100% sin errores).
+Período: 27/11 15:44 → 30/11 08:46 (hora AR), 65.0 hs.
+Consultas: 34281 (100% sin errores).
 
 **Veredicto: ❌ NO PASA**
 

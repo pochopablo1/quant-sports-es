@@ -40,3 +40,7 @@
 2026-11-30 00:06:02,419 INFO C14 arrancó: 5.75 hs, cada 30 s. Ctrl+C para cortar.
 2026-11-30 02:01:32,469 WARNING Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /api/usdt/ars/20
 2026-11-30 05:51:02,509 INFO C14 terminado. Reporte: python reporte.py c14
+2026-11-30 05:57:31,394 INFO Bitso con libro usdt_ars por API: sí
+2026-11-30 06:01:20,449 INFO Bitso con libro usdt_ars por API: sí
+2026-11-30 06:01:20,450 INFO C14 arrancó: 5.75 hs, cada 30 s. Ctrl+C para cortar.
+2026-11-30 11:46:20,534 INFO C14 terminado. Reporte: python reporte.py c14
