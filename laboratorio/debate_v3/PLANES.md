@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **17** · actualizado 2026-11-30 02:36 UTC · lo mantiene Claude.
+Ronda actual: **17** · actualizado 2026-11-30 03:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 17 | la valija ociosa de los viajeros · archivos históricos de la parroquia o del registro civil · el "dato" boca a boca (+ invitada: la Mancha de Humedad) | La Valija de Ida · el Bautismo Devuelto. Semilla: los libros de bautismo de Luján dicen de qué pueblo de Italia o España vino el abuelo; la IA lee la partida y lo ilegible queda como "la Mancha" que la familia juega a adivinar; el bot junta datos boca a boca de quién viaja a dónde con media valija vacía a la ida; el viajero lleva un sobre (copia de la partida, foto de los descendientes, carta y tierra del patio) a la parroquia del pueblo de origen y trae la foto de la pila y la partida de allá; página con las dos partidas enfrentadas; plata por la búsqueda en pesos, Crédito de Valija para el viajero, comisión de agencia por el viaje a la raíz y municipios de afuera con Factura E | apertura hecha. Falta el "sí, y además" de Gemini |
+| 17 | la valija ociosa de los viajeros · archivos históricos de la parroquia o del registro civil · el "dato" boca a boca (+ invitada: la Mancha de Humedad) | La Valija de Ida · el Bautismo Devuelto. Semilla: los libros de bautismo de Luján dicen de qué pueblo de Italia o España vino el abuelo; la IA lee la partida y lo ilegible queda como "la Mancha" que la familia juega a adivinar; el bot junta datos boca a boca de quién viaja a dónde con media valija vacía a la ida; el viajero lleva un sobre (copia de la partida, foto de los descendientes, carta y tierra del patio) a la parroquia del pueblo de origen y trae la foto de la pila y la partida de allá; página con las dos partidas enfrentadas; plata por la búsqueda en pesos, Crédito de Valija para el viajero, comisión de agencia por el viaje a la raíz y municipios de afuera con Factura E | vuelta 2 hecha (Gemini: Pasaporte de la Mancha, Italea, Remesa Inversa; Claude: Mancha con ticket, Carta de Color de las Dos Tierras con SoilGrids, acuarelas gemelas, Audio del Apellido, libro de visitas doble; chequeo: existe en piezas, no la combinación). Falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 

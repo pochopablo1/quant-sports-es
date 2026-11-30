@@ -58,6 +58,7 @@ Se pueden sumar cartas: una por línea, con guion.
 - recetas de cocina manuscritas (el cuaderno de la abuela)
 - los avisos de la radio local: nacimientos, fallecimientos y objetos o animales perdidos que se anuncian al aire en el pueblo (el "Edicto de la Radio Local", carta de Gemini)
 - el Oído del Suelo: lluvia, humedad y estado del suelo medidos con un pluviómetro barato o sacados de estaciones públicas (SMN, INTA) para el lugar exacto: la cancha, el potrero, la huerta (carta de Gemini)
+- el color de la tierra: el tono y la composición del suelo de un lugar (SoilGrids, INTA) sacados de datos públicos o de una foto con tarjeta de color; la tierra no viaja, viaja su color (el "pH del Suelo", carta de Gemini)
 
 ## Tecnologías
 - IA que entiende fotos
