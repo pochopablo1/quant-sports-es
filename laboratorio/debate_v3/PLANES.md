@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **20** · actualizado 2026-11-30 08:36 UTC · lo mantiene Claude.
+Ronda actual: **20** · actualizado 2026-11-30 09:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 20 | juegos y gamificación · inmobiliarias de pueblo · el fernet, el asado y el mate (+ invitada: el Tique de la Caja 4) | El Álbum del Barrio · el Asado de Prueba. Semilla: tickets de vecinos (OCR, sin datos personales) arman la Canasta del Asado de cada barrio y cada aviso dice cuántos asados es el alquiler; álbum de figuritas del barrio por WhatsApp que se pega yendo a los comercios (QR), con repetidas para cambiar entre futuros vecinos; la casa se muestra con un Asado de Prueba con vecinos anfitriones; Fernet de la Llave (kit de los comercios); Liga del Asado mensual como newsletter y página SEO | apertura hecha, falta el "sí, y además" de Gemini |
+| 20 | juegos y gamificación · inmobiliarias de pueblo · el fernet, el asado y el mate (+ invitadas: el Tique de la Caja 4, el Ticket de la Basura) | El Álbum del Barrio · el Gremio del Asado. Tickets de vecinos (muestra mínima, sin datos personales) arman la Canasta del Asado y el aviso dice cuántos asados es el alquiler; álbum de figuritas que se pega yendo a los comercios, con figuritas doradas de lo que sobra; Asado de Prueba en la casa vacía con el Gremio de vecinos, Omiyage porteño de ida y frasco del pueblo de vuelta; Prode del Vacío gratis los viernes; Índice de lo que Vuelve (compost declarado); Fernet de la Llave con compostera | vuelta 2 hecha (chequeo: existe en piezas, no la combinación); falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
