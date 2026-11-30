@@ -1,12 +1,12 @@
 # Tablero de ideas · Debate V3
 
-Ronda actual: **18** · actualizado 2026-11-30 04:36 UTC · lo mantiene Claude.
+Ronda actual: **18** · actualizado 2026-11-30 05:36 UTC · lo mantiene Claude.
 
 ## Ronda en curso
 
 | Ronda | Cartas | Idea (nombre de trabajo) | Estado |
 |---|---|---|---|
-| 18 | excedentes de huerta y cocina por el estado de WhatsApp · el WhatsApp como canal para todo · la app de mascotas perdidas (+ invitada: el QR en la Lápida, dado vuelta) | La Vianda que lo Llama · el Viandero Conocido. Semilla: cocineras de la Feria de Platos hacen comida casera para perros y el bot les arma la ruta semanal; el alta del perro es una foto y un audio por WhatsApp que arma su ficha en la app de mascotas perdidas (debilidad, miedo, zona de fuga); si se pierde, primero salen las Vianderas que el perro conoce por el olor, con su vianda en la bolsa, y la tarjeta va en el estado del plato del día; Tarro Faro en las cocinas como estación de olor; tupper y chapita con el mismo QR (lápida al revés); plata por comisión de viandas, Seguro de Olor, Plato de Gracias y chapitas | apertura hecha, falta la vuelta de Gemini |
+| 18 | excedentes de huerta y cocina por el estado de WhatsApp · el WhatsApp como canal para todo · la app de mascotas perdidas (+ invitada: el QR en la Lápida, dado vuelta) | La Vianda que lo Llama · el Viandero Conocido. Semilla: cocineras de la Feria de Platos hacen comida casera para perros y el bot les arma la ruta semanal; el alta del perro es una foto y un audio por WhatsApp que arma su ficha en la app de mascotas perdidas (debilidad, miedo, zona de fuga); si se pierde, primero salen las Vianderas que el perro conoce por el olor, con su vianda en la bolsa, y la tarjeta va en el estado del plato del día; Tarro Faro en las cocinas como estación de olor; tupper y chapita con el mismo QR (lápida al revés); plata por comisión de viandas, Seguro de Olor, Plato de Gracias y chapitas ; vuelta 2: Faro de Narices (Libreta de Sabores, Postas de Olor en puertas con dueño, Tinkuy de Vianderas), Parte de Olfato con lluvia/humedad/viento del SMN, la vianda como chequeo de vida, Caldo Faro de tormenta y estado con la silla vacía | vuelta 2 hecha (chequeo: existe en piezas, no la combinación), falta la última vuelta de Gemini |
 
 ## Ideas cerradas
 
