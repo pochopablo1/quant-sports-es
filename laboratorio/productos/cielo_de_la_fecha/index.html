@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Cielo de la Fecha · ¿Qué día casarse según el clima?</title>
+<meta name="description" content="Compará fechas para tu casamiento con 30 años de clima del lugar: probabilidad de lluvia, temperatura, viento, puesta del sol, hora dorada para las fotos y la luna.">
+<meta property="og:title" content="El Cielo de la Fecha">
+<meta property="og:description" content="¿Y si llueve? Compará fechas de casamiento con 30 años de clima, la puesta del sol y la luna.">
+<style>
+:root{
+  --fondo:#f7f3ee; --papel:#ffffff; --tinta:#1f1b2d; --suave:#6b6478; --linea:#e6dfd6;
+  --acento:#b5562f; --acento-suave:#f6e3d8; --oro:#c9922e; --bien:#2f7a4f; --bien-suave:#e3f1e8;
+  --sombra:0 1px 2px rgba(31,27,45,.06),0 4px 16px rgba(31,27,45,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --fondo:#14121c; --papel:#1e1b29; --tinta:#efeaf6; --suave:#a69fb6; --linea:#332e42;
+    --acento:#e8875c; --acento-suave:#3a2620; --oro:#e0b25a; --bien:#6cc493; --bien-suave:#1d3326;
+    --sombra:none;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.1;margin:8px 0 8px;letter-spacing:-.02em}
+h1 span{color:var(--acento)}
+.bajada{color:var(--suave);margin:0 0 24px;max-width:60ch}
+.tarjeta{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:18px;box-shadow:var(--sombra)}
+label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+input{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--linea);border-radius:10px;background:var(--fondo);color:var(--tinta)}
+input:focus{outline:2px solid var(--acento);outline-offset:1px}
+.campo{margin-bottom:14px;position:relative}
+.fechas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media (max-width:560px){.fechas{grid-template-columns:1fr}}
+.sugerencias{position:absolute;z-index:5;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--papel);border:1px solid var(--linea);border-radius:10px;box-shadow:var(--sombra)}
+.sugerencias li{padding:8px 10px;border-radius:8px;cursor:pointer}
+.sugerencias li:hover,.sugerencias li[aria-selected=true]{background:var(--acento-suave)}
+.sugerencias small{color:var(--suave)}
+button{font:inherit;font-weight:600;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}
+.primario{background:var(--acento);color:#fff;width:100%}
+.primario:disabled{opacity:.6;cursor:wait}
+.secundario{background:var(--acento-suave);color:var(--tinta)}
+.nota{font-size:13px;color:var(--suave);margin:10px 0 0}
+.error{color:var(--acento);font-weight:600}
+#resultado{margin-top:28px}
+.grilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fecha h3{margin:0 0 2px;font-size:18px}
+.fecha .lugar{color:var(--suave);font-size:13px;margin-bottom:12px}
+.fecha.mejor{border:2px solid var(--bien)}
+.sello{display:inline-block;background:var(--bien-suave);color:var(--bien);font-size:12px;font-weight:700;padding:3px 8px;border-radius:99px;margin-bottom:8px}
+.dato{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--linea);font-size:15px}
+.dato b{font-variant-numeric:tabular-nums}
+.lluvia-grande{font-size:34px;font-weight:800;line-height:1;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.lluvia-grande small{font-size:14px;font-weight:600;color:var(--suave)}
+.barra{height:8px;border-radius:99px;background:var(--linea);overflow:hidden;margin:8px 0 10px}
+.barra i{display:block;height:100%;background:var(--acento)}
+h2{font-size:22px;margin:28px 0 10px}
+.horario{list-style:none;padding:0;margin:0}
+.horario li{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--linea)}
+.horario time{font-weight:700;font-variant-numeric:tabular-nums;color:var(--oro)}
+.relato{font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.6;margin:0}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+footer{margin-top:40px;color:var(--suave);font-size:13px}
+footer a{color:inherit}
+.oculto{display:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>El Cielo de <span>la Fecha</span></h1>
+  <p class="bajada">¿Y si llueve? Cargá el lugar y hasta tres fechas posibles para el casamiento. Comparamos 30 años de clima de ese punto exacto, la puesta del sol, la hora dorada para las fotos y la luna.</p>
+
+  <form id="formulario" class="tarjeta" autocomplete="off">
+    <div class="campo">
+      <label for="lugar">¿Dónde es? (salón, estancia, pueblo o ciudad)</label>
+      <input id="lugar" name="lugar" placeholder="Ej.: Luján, Pilar, Capilla del Señor…" required
+             role="combobox" aria-expanded="false" aria-controls="sugerencias" aria-autocomplete="list">
+      <ul id="sugerencias" class="sugerencias oculto" role="listbox"></ul>
+    </div>
+    <div class="campo">
+      <label>Fechas posibles</label>
+      <div class="fechas">
+        <input type="date" id="fecha1" aria-label="Fecha 1" required>
+        <input type="date" id="fecha2" aria-label="Fecha 2">
+        <input type="date" id="fecha3" aria-label="Fecha 3">
+      </div>
+    </div>
+    <button class="primario" id="comparar" type="submit">Comparar fechas</button>
+    <p class="nota">Es la estadística de cada día del año en ese lugar, no un pronóstico: el pronóstico real aparece recién 16 días antes.</p>
+    <p class="nota error oculto" id="error" role="alert"></p>
+  </form>
+
+  <section id="resultado" class="oculto" aria-live="polite"></section>
+
+  <footer>
+    Datos de clima: <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> (reanálisis ERA5, 1995–2024).
+    Sol y luna calculados con <a href="https://github.com/mourner/suncalc" rel="noopener">SunCalc</a>.
+    Lugares: <a href="https://open-meteo.com/en/docs/geocoding-api" rel="noopener">Open-Meteo Geocoding</a> (GeoNames).
+  </footer>
+</main>
+
+<script>
+/* SunCalc 1.9.0 · licencia BSD-2-Clause:
+Copyright (c) 2014, Vladimir Agafonkin
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are
+permitted provided that the following conditions are met:
+
+   1. Redistributions of source code must retain the above copyright notice, this list of
+      conditions and the following disclaimer.
+
+   2. Redistributions in binary form must reproduce the above copyright notice, this list
+      of conditions and the following disclaimer in the documentation and/or other materials
+      provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR
+TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+*/
+/*
+ (c) 2011-2015, Vladimir Agafonkin
+ SunCalc is a JavaScript library for calculating sun/moon position and light phases.
+ https://github.com/mourner/suncalc
+*/
+
+(function () { 'use strict';
+
+// shortcuts for easier to read formulas
+
+var PI   = Math.PI,
+    sin  = Math.sin,
+    cos  = Math.cos,
+    tan  = Math.tan,
+    asin = Math.asin,
+    atan = Math.atan2,
+    acos = Math.acos,
+    rad  = PI / 180;
+
+// sun calculations are based on http://aa.quae.nl/en/reken/zonpositie.html formulas
+
+
+// date/time constants and conversions
+
+var dayMs = 1000 * 60 * 60 * 24,
+    J1970 = 2440588,
+    J2000 = 2451545;
+
+function toJulian(date) { return date.valueOf() / dayMs - 0.5 + J1970; }
+function fromJulian(j)  { return new Date((j + 0.5 - J1970) * dayMs); }
+function toDays(date)   { return toJulian(date) - J2000; }
+
+
+// general calculations for position
+
+var e = rad * 23.4397; // obliquity of the Earth
+
+function rightAscension(l, b) { return atan(sin(l) * cos(e) - tan(b) * sin(e), cos(l)); }
+function declination(l, b)    { return asin(sin(b) * cos(e) + cos(b) * sin(e) * sin(l)); }
+
+function azimuth(H, phi, dec)  { return atan(sin(H), cos(H) * sin(phi) - tan(dec) * cos(phi)); }
+function altitude(H, phi, dec) { return asin(sin(phi) * sin(dec) + cos(phi) * cos(dec) * cos(H)); }
+
+function siderealTime(d, lw) { return rad * (280.16 + 360.9856235 * d) - lw; }
+
+function astroRefraction(h) {
+    if (h < 0) // the following formula works for positive altitudes only.
+        h = 0; // if h = -0.08901179 a div/0 would occur.
+
+    // formula 16.4 of "Astronomical Algorithms" 2nd edition by Jean Meeus (Willmann-Bell, Richmond) 1998.
+    // 1.02 / tan(h + 10.26 / (h + 5.10)) h in degrees, result in arc minutes -> converted to rad:
+    return 0.0002967 / Math.tan(h + 0.00312536 / (h + 0.08901179));
+}
+
+// general sun calculations
+
+function solarMeanAnomaly(d) { return rad * (357.5291 + 0.98560028 * d); }
+
+function eclipticLongitude(M) {
+
+    var C = rad * (1.9148 * sin(M) + 0.02 * sin(2 * M) + 0.0003 * sin(3 * M)), // equation of center
+        P = rad * 102.9372; // perihelion of the Earth
+
+    return M + C + P + PI;
+}
+
+function sunCoords(d) {
+
+    var M = solarMeanAnomaly(d),
+        L = eclipticLongitude(M);
+
+    return {
+        dec: declination(L, 0),
+        ra: rightAscension(L, 0)
+    };
+}
+
+
+var SunCalc = {};
+
+
+// calculates sun position for a given date and latitude/longitude
+
+SunCalc.getPosition = function (date, lat, lng) {
+
+    var lw  = rad * -lng,
+        phi = rad * lat,
+        d   = toDays(date),
+
+        c  = sunCoords(d),
+        H  = siderealTime(d, lw) - c.ra;
+
+    return {
+        azimuth: azimuth(H, phi, c.dec),
+        altitude: altitude(H, phi, c.dec)
+    };
+};
+
+
+// sun times configuration (angle, morning name, evening name)
+
+var times = SunCalc.times = [
+    [-0.833, 'sunrise',       'sunset'      ],
+    [  -0.3, 'sunriseEnd',    'sunsetStart' ],
+    [    -6, 'dawn',          'dusk'        ],
+    [   -12, 'nauticalDawn',  'nauticalDusk'],
+    [   -18, 'nightEnd',      'night'       ],
+    [     6, 'goldenHourEnd', 'goldenHour'  ]
+];
+
+// adds a custom time to the times config
+
+SunCalc.addTime = function (angle, riseName, setName) {
+    times.push([angle, riseName, setName]);
+};
+
+
+// calculations for sun times
+
+var J0 = 0.0009;
+
+function julianCycle(d, lw) { return Math.round(d - J0 - lw / (2 * PI)); }
+
+function approxTransit(Ht, lw, n) { return J0 + (Ht + lw) / (2 * PI) + n; }
+function solarTransitJ(ds, M, L)  { return J2000 + ds + 0.0053 * sin(M) - 0.0069 * sin(2 * L); }
+
+function hourAngle(h, phi, d) { return acos((sin(h) - sin(phi) * sin(d)) / (cos(phi) * cos(d))); }
+function observerAngle(height) { return -2.076 * Math.sqrt(height) / 60; }
+
+// returns set time for the given sun altitude
+function getSetJ(h, lw, phi, dec, n, M, L) {
+
+    var w = hourAngle(h, phi, dec),
+        a = approxTransit(w, lw, n);
+    return solarTransitJ(a, M, L);
+}
+
+
+// calculates sun times for a given date, latitude/longitude, and, optionally,
+// the observer height (in meters) relative to the horizon
+
+SunCalc.getTimes = function (date, lat, lng, height) {
+
+    height = height || 0;
+
+    var lw = rad * -lng,
+        phi = rad * lat,
+
+        dh = observerAngle(height),
+
+        d = toDays(date),
+        n = julianCycle(d, lw),
+        ds = approxTransit(0, lw, n),
+
+        M = solarMeanAnomaly(ds),
+        L = eclipticLongitude(M),
+        dec = declination(L, 0),
+
+        Jnoon = solarTransitJ(ds, M, L),
+
+        i, len, time, h0, Jset, Jrise;
+
+
+    var result = {
+        solarNoon: fromJulian(Jnoon),
+        nadir: fromJulian(Jnoon - 0.5)
+    };
+
+    for (i = 0, len = times.length; i < len; i += 1) {
+        time = times[i];
+        h0 = (time[0] + dh) * rad;
+
+        Jset = getSetJ(h0, lw, phi, dec, n, M, L);
+        Jrise = Jnoon - (Jset - Jnoon);
+
+        result[time[1]] = fromJulian(Jrise);
+        result[time[2]] = fromJulian(Jset);
+    }
+
+    return result;
+};
+
+
+// moon calculations, based on http://aa.quae.nl/en/reken/hemelpositie.html formulas
+
+function moonCoords(d) { // geocentric ecliptic coordinates of the moon
+
+    var L = rad * (218.316 + 13.176396 * d), // ecliptic longitude
+        M = rad * (134.963 + 13.064993 * d), // mean anomaly
+        F = rad * (93.272 + 13.229350 * d),  // mean distance
+
+        l  = L + rad * 6.289 * sin(M), // longitude
+        b  = rad * 5.128 * sin(F),     // latitude
+        dt = 385001 - 20905 * cos(M);  // distance to the moon in km
+
+    return {
+        ra: rightAscension(l, b),
+        dec: declination(l, b),
+        dist: dt
+    };
+}
+
+SunCalc.getMoonPosition = function (date, lat, lng) {
+
+    var lw  = rad * -lng,
+        phi = rad * lat,
+        d   = toDays(date),
+
+        c = moonCoords(d),
+        H = siderealTime(d, lw) - c.ra,
+        h = altitude(H, phi, c.dec),
+        // formula 14.1 of "Astronomical Algorithms" 2nd edition by Jean Meeus (Willmann-Bell, Richmond) 1998.
+        pa = atan(sin(H), tan(phi) * cos(c.dec) - sin(c.dec) * cos(H));
+
+    h = h + astroRefraction(h); // altitude correction for refraction
+
+    return {
+        azimuth: azimuth(H, phi, c.dec),
+        altitude: h,
+        distance: c.dist,
+        parallacticAngle: pa
+    };
+};
+
+
+// calculations for illumination parameters of the moon,
+// based on http://idlastro.gsfc.nasa.gov/ftp/pro/astro/mphase.pro formulas and
+// Chapter 48 of "Astronomical Algorithms" 2nd edition by Jean Meeus (Willmann-Bell, Richmond) 1998.
+
+SunCalc.getMoonIllumination = function (date) {
+
+    var d = toDays(date || new Date()),
+        s = sunCoords(d),
+        m = moonCoords(d),
+
+        sdist = 149598000, // distance from Earth to Sun in km
+
+        phi = acos(sin(s.dec) * sin(m.dec) + cos(s.dec) * cos(m.dec) * cos(s.ra - m.ra)),
+        inc = atan(sdist * sin(phi), m.dist - sdist * cos(phi)),
+        angle = atan(cos(s.dec) * sin(s.ra - m.ra), sin(s.dec) * cos(m.dec) -
+                cos(s.dec) * sin(m.dec) * cos(s.ra - m.ra));
+
+    return {
+        fraction: (1 + cos(inc)) / 2,
+        phase: 0.5 + 0.5 * inc * (angle < 0 ? -1 : 1) / Math.PI,
+        angle: angle
+    };
+};
+
+
+function hoursLater(date, h) {
+    return new Date(date.valueOf() + h * dayMs / 24);
+}
+
+// calculations for moon rise/set times are based on http://www.stargazing.net/kepler/moonrise.html article
+
+SunCalc.getMoonTimes = function (date, lat, lng, inUTC) {
+    var t = new Date(date);
+    if (inUTC) t.setUTCHours(0, 0, 0, 0);
+    else t.setHours(0, 0, 0, 0);
+
+    var hc = 0.133 * rad,
+        h0 = SunCalc.getMoonPosition(t, lat, lng).altitude - hc,
+        h1, h2, rise, set, a, b, xe, ye, d, roots, x1, x2, dx;
+
+    // go in 2-hour chunks, each time seeing if a 3-point quadratic curve crosses zero (which means rise or set)
+    for (var i = 1; i <= 24; i += 2) {
+        h1 = SunCalc.getMoonPosition(hoursLater(t, i), lat, lng).altitude - hc;
+        h2 = SunCalc.getMoonPosition(hoursLater(t, i + 1), lat, lng).altitude - hc;
+
+        a = (h0 + h2) / 2 - h1;
+        b = (h2 - h0) / 2;
+        xe = -b / (2 * a);
+        ye = (a * xe + b) * xe + h1;
+        d = b * b - 4 * a * h1;
+        roots = 0;
+
+        if (d >= 0) {
+            dx = Math.sqrt(d) / (Math.abs(a) * 2);
+            x1 = xe - dx;
+            x2 = xe + dx;
+            if (Math.abs(x1) <= 1) roots++;
+            if (Math.abs(x2) <= 1) roots++;
+            if (x1 < -1) x1 = x2;
+        }
+
+        if (roots === 1) {
+            if (h0 < 0) rise = i + x1;
+            else set = i + x1;
+
+        } else if (roots === 2) {
+            rise = i + (ye < 0 ? x2 : x1);
+            set = i + (ye < 0 ? x1 : x2);
+        }
+
+        if (rise && set) break;
+
+        h0 = h2;
+    }
+
+    var result = {};
+
+    if (rise) result.rise = hoursLater(t, rise);
+    if (set) result.set = hoursLater(t, set);
+
+    if (!rise && !set) result[ye > 0 ? 'alwaysUp' : 'alwaysDown'] = true;
+
+    return result;
+};
+
+
+// export as Node module / AMD module / browser variable
+if (typeof exports === 'object' && typeof module !== 'undefined') module.exports = SunCalc;
+else if (typeof define === 'function' && define.amd) define(SunCalc);
+else window.SunCalc = SunCalc;
+
+}());
+
+</script>
+<script>
+"use strict";
+const API_GEO = "https://geocoding-api.open-meteo.com/v1/search";
+const API_CLIMA = "https://archive-api.open-meteo.com/v1/archive";
+const ANIO_DESDE = 1995, ANIO_HASTA = 2024, VENTANA_DIAS = 3;
+const LLUVIA_MM = 1, LLUVIA_FUERTE_MM = 10, RAFAGA_KMH = 50;
+
+const $ = (id) => document.getElementById(id);
+let lugarElegido = null;
+const cacheClima = new Map();
+
+// ---------- utilidades de fecha y hora ----------
+function partesFecha(iso) { const [y, m, d] = iso.split("-").map(Number); return { y, m, d }; }
+function fechaLarga(iso) {
+  const { y, m, d } = partesFecha(iso);
+  return new Intl.DateTimeFormat("es-AR", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+    .format(new Date(Date.UTC(y, m - 1, d)));
+}
+function hora(fecha, tz) {
+  if (!fecha || isNaN(fecha)) return "—";
+  return new Intl.DateTimeFormat("es-AR", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: tz }).format(fecha);
+}
+function redondear5(fecha) { const ms = 5 * 60 * 1000; return new Date(Math.round(fecha.getTime() / ms) * ms); }
+function sumarMin(fecha, min) { return new Date(fecha.getTime() + min * 60000); }
+// día del año en un año no bisiesto de referencia (el 29/2 cuenta como 28/2)
+function diaDelAnio(m, d) {
+  if (m === 2 && d === 29) d = 28;
+  return Math.round((Date.UTC(2001, m - 1, d) - Date.UTC(2001, 0, 1)) / 86400000);
+}
+function distanciaCircular(a, b) { const x = Math.abs(a - b); return Math.min(x, 365 - x); }
+function mediana(xs) {
+  const v = xs.filter((x) => x != null && !isNaN(x)).sort((a, b) => a - b);
+  if (!v.length) return null;
+  const k = Math.floor(v.length / 2);
+  return v.length % 2 ? v[k] : (v[k - 1] + v[k]) / 2;
+}
+
+// ---------- clima histórico ----------
+async function bajarClima(lat, lon) {
+  const clave = lat.toFixed(3) + "," + lon.toFixed(3);
+  if (cacheClima.has(clave)) return cacheClima.get(clave);
+  const params = new URLSearchParams({
+    latitude: lat, longitude: lon,
+    start_date: `${ANIO_DESDE}-01-01`, end_date: `${ANIO_HASTA}-12-31`,
+    daily: "precipitation_sum,temperature_2m_max,temperature_2m_min,wind_gusts_10m_max",
+    timezone: "auto",
+  });
+  const r = await fetch(`${API_CLIMA}?${params}`);
+  if (!r.ok) throw new Error("No pudimos bajar el clima histórico (" + r.status + "). Probá de nuevo en un rato.");
+  const datos = await r.json();
+  if (!datos.daily || !datos.daily.time) throw new Error("El servicio de clima no devolvió datos para ese lugar.");
+  cacheClima.set(clave, datos);
+  return datos;
+}
+
+function estadisticas(daily, iso) {
+  const { m, d } = partesFecha(iso);
+  const objetivo = diaDelAnio(m, d);
+  const lluvia = [], tmax = [], tmin = [], rafaga = [];
+  for (let i = 0; i < daily.time.length; i++) {
+    const [, mm, dd] = daily.time[i].split("-").map(Number);
+    if (distanciaCircular(diaDelAnio(mm, dd), objetivo) > VENTANA_DIAS) continue;
+    lluvia.push(daily.precipitation_sum[i]);
+    tmax.push(daily.temperature_2m_max[i]);
+    tmin.push(daily.temperature_2m_min[i]);
+    rafaga.push(daily.wind_gusts_10m_max ? daily.wind_gusts_10m_max[i] : null);
+  }
+  const conDato = lluvia.filter((x) => x != null);
+  const n = conDato.length;
+  const rafConDato = rafaga.filter((x) => x != null);
+  return {
+    n,
+    probLluvia: n ? conDato.filter((x) => x >= LLUVIA_MM).length / n : null,
+    probFuerte: n ? conDato.filter((x) => x >= LLUVIA_FUERTE_MM).length / n : null,
+    tmax: mediana(tmax), tmin: mediana(tmin),
+    probViento: rafConDato.length ? rafConDato.filter((x) => x >= RAFAGA_KMH).length / rafConDato.length : null,
+  };
+}
+
+// ---------- sol y luna ----------
+function nombreFase(f) {
+  if (f < 0.03 || f > 0.97) return "luna nueva";
+  if (f < 0.22) return "luna creciente";
+  if (f < 0.28) return "cuarto creciente";
+  if (f < 0.47) return "creciente gibosa";
+  if (f < 0.53) return "luna llena";
+  if (f < 0.72) return "menguante gibosa";
+  if (f < 0.78) return "cuarto menguante";
+  return "luna menguante";
+}
+function cielo(iso, lat, lon) {
+  const { y, m, d } = partesFecha(iso);
+  const mediodia = new Date(Date.UTC(y, m - 1, d, 12) - (lon / 15) * 3600000); // mediodía solar aproximado
+  const t = SunCalc.getTimes(mediodia, lat, lon);
+  const ilum = SunCalc.getMoonIllumination(t.sunset);
+  // salida de la luna: se busca entre 2 h antes de la puesta del sol y 5 h después
+  let salidaLuna = null, lunaArriba = false;
+  let antes = SunCalc.getMoonPosition(sumarMin(t.sunset, -120), lat, lon).altitude;
+  for (let min = -115; min <= 300; min += 5) {
+    const alt = SunCalc.getMoonPosition(sumarMin(t.sunset, min), lat, lon).altitude;
+    if (antes <= 0 && alt > 0 && !salidaLuna) salidaLuna = sumarMin(t.sunset, min);
+    antes = alt;
+  }
+  lunaArriba = SunCalc.getMoonPosition(sumarMin(t.sunset, 90), lat, lon).altitude > 0;
+  return {
+    puesta: t.sunset, horaDorada: t.goldenHour, anochecer: t.dusk,
+    fase: ilum.phase, iluminacion: ilum.fraction, salidaLuna, lunaArriba,
+  };
+}
+
+// ---------- horario y relato ----------
+function horario(c) {
+  const fotos = c.horaDorada;
+  const ceremonia = redondear5(sumarMin(fotos, -50));
+  const lista = [
+    { t: ceremonia, txt: "Ceremonia (unos 30 minutos)" },
+    { t: redondear5(sumarMin(fotos, -15)), txt: "Saludos y salida de los novios" },
+    { t: redondear5(fotos), txt: "Fotos de los novios en la hora dorada, hasta que se pone el sol" },
+    { t: redondear5(c.puesta), txt: "Puesta del sol" },
+  ];
+  if (c.salidaLuna && c.iluminacion > 0.45) {
+    lista.push({ t: redondear5(c.salidaLuna), txt: `Sale la luna (${Math.round(c.iluminacion * 100)}% iluminada): buen momento para el brindis afuera` });
+  }
+  return lista.sort((a, b) => a.t - b.t);
+}
+function estacion(m, lat) {
+  const sur = lat < 0;
+  const est = [ "verano", "verano", "otoño", "otoño", "otoño", "invierno", "invierno", "invierno", "primavera", "primavera", "primavera", "verano" ][m - 1];
+  if (sur) return est;
+  return { verano: "invierno", invierno: "verano", otoño: "primavera", primavera: "otoño" }[est];
+}
+function relato(iso, nombreLugar, e, c, tz) {
+  const { m } = partesFecha(iso);
+  const est = estacion(m, lugarElegido.latitude);
+  const pl = e.probLluvia;
+  const frasesLluvia = pl == null ? "" :
+    pl < 0.12 ? "En treinta años, ese día casi nunca llovió: el cielo suele estar de su lado." :
+    pl < 0.25 ? "En treinta años, ese día llovió pocas veces: hay que llevar un plan B, pero el cielo suele acompañar." :
+    pl < 0.40 ? "Es una fecha de cielo cambiante: conviene tener a mano el plan B y mirar el pronóstico dos semanas antes." :
+    "Es un día que en la historia llovió seguido: si es al aire libre, la carpa no es un lujo, es parte de la fiesta.";
+  const temp = e.tmax == null ? "" : ` La tarde suele rondar los ${Math.round(e.tmax)} °C y la noche baja a unos ${Math.round(e.tmin)} °C.`;
+  const fase = nombreFase(c.fase);
+  const luna = c.iluminacion > 0.9 ? `Esa noche hay ${fase}: va a iluminar la fiesta entera.` :
+    c.salidaLuna && c.iluminacion > 0.45 ? `La ${fase} sale a las ${hora(c.salidaLuna, tz)}, justo para el brindis.` :
+    c.iluminacion < 0.1 ? "Es noche de luna nueva: el cielo queda oscuro y, lejos de las luces, se ven las estrellas." :
+    `La luna está en fase de ${fase}.`;
+  return `El ${fechaLarga(iso)}, en ${nombreLugar}, es un día de ${est}. El sol se despide a las ${hora(c.puesta, tz)} y la luz dorada para las fotos empieza a las ${hora(c.horaDorada, tz)}.${temp} ${frasesLluvia} ${luna}`;
+}
+
+// ---------- pantalla ----------
+const mayuscula = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const pct = (x) => (x == null ? "—" : Math.round(x * 100) + "%");
+function escapar(s) { return String(s).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch])); }
+
+function nombreDeLugar(l) { return [l.name, l.admin1, l.country].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", "); }
+
+function pintar(fechas, filas) {
+  const tz = lugarElegido.timezone || "UTC";
+  const nombre = nombreDeLugar(lugarElegido);
+  // la mejor: menos lluvia; en empate (±3 puntos), menos viento
+  let mejor = 0;
+  filas.forEach((f, i) => {
+    const a = f.e, b = filas[mejor].e;
+    const puntaje = (x) => (x.probLluvia ?? 1) * 100 + (x.probViento ?? 0) * 30;
+    if (puntaje(a) < puntaje(b)) mejor = i;
+  });
+  const tarjetas = filas.map((f, i) => {
+    const { e, c } = f;
+    return `<article class="tarjeta fecha${filas.length > 1 && i === mejor ? " mejor" : ""}">
+      ${filas.length > 1 && i === mejor ? '<span class="sello">La mejor según el cielo</span>' : ""}
+      <h3>${escapar(mayuscula(fechaLarga(f.iso)))}</h3>
+      <div class="lugar">${escapar(nombre)}</div>
+      <div class="lluvia-grande">${pct(e.probLluvia)} <small>de días con lluvia</small></div>
+      <div class="barra" aria-hidden="true"><i style="width:${Math.round((e.probLluvia ?? 0) * 100)}%"></i></div>
+      <div class="dato"><span>Lluvia fuerte (10 mm o más)</span><b>${pct(e.probFuerte)}</b></div>
+      <div class="dato"><span>Temperatura típica</span><b>${e.tmax == null ? "—" : Math.round(e.tmin) + "° a " + Math.round(e.tmax) + "°"}</b></div>
+      <div class="dato"><span>Días con ráfagas fuertes</span><b>${pct(e.probViento)}</b></div>
+      <div class="dato"><span>Puesta del sol</span><b>${hora(c.puesta, tz)}</b></div>
+      <div class="dato"><span>Hora dorada</span><b>${hora(c.horaDorada, tz)} a ${hora(c.puesta, tz)}</b></div>
+      <div class="dato"><span>Luna</span><b>${nombreFase(c.fase)} · ${Math.round(c.iluminacion * 100)}%</b></div>
+    </article>`;
+  }).join("");
+  const elegida = filas[mejor];
+  const pasos = horario(elegida.c).map((p) => `<li><time>${hora(p.t, tz)}</time><span>${escapar(p.txt)}</span></li>`).join("");
+  $("resultado").innerHTML = `
+    <div class="grilla">${tarjetas}</div>
+    <h2>Horario armado por el cielo · ${escapar(fechaLarga(elegida.iso))}</h2>
+    <div class="tarjeta"><ul class="horario">${pasos}</ul>
+      <p class="nota">Pensado para casamiento al aire libre: la ceremonia termina antes de la hora dorada para que las fotos tengan la mejor luz.</p></div>
+    <h2>El relato del día</h2>
+    <div class="tarjeta"><p class="relato">${escapar(relato(elegida.iso, lugarElegido.name, elegida.e, elegida.c, tz))}</p>
+      <div class="acciones">
+        <button class="secundario" id="copiar" type="button">Copiar link para la familia</button>
+        <button class="secundario" id="whatsapp" type="button">Mandar por WhatsApp</button>
+      </div></div>
+    <p class="nota">Basado en ${elegida.e.n} días (${VENTANA_DIAS} días antes y después de cada fecha, de ${ANIO_DESDE} a ${ANIO_HASTA}). "Día con lluvia" = 1 mm o más en el día.</p>`;
+  $("resultado").classList.remove("oculto");
+  const link = linkCompartir(fechas);
+  $("copiar").onclick = async () => {
+    try { await navigator.clipboard.writeText(link); $("copiar").textContent = "¡Link copiado!"; }
+    catch { prompt("Copiá el link:", link); }
+  };
+  $("whatsapp").onclick = () => {
+    const txt = `Mirá el cielo de nuestras fechas posibles en ${lugarElegido.name}: ${link}`;
+    window.open("https://wa.me/?text=" + encodeURIComponent(txt), "_blank", "noopener");
+  };
+}
+
+function linkCompartir(fechas) {
+  const p = new URLSearchParams({
+    lugar: lugarElegido.name, region: lugarElegido.admin1 || "", pais: lugarElegido.country || "",
+    lat: lugarElegido.latitude.toFixed(4), lon: lugarElegido.longitude.toFixed(4), tz: lugarElegido.timezone || "UTC",
+    fechas: fechas.join(","),
+  });
+  return location.origin + location.pathname + "#" + p.toString();
+}
+
+async function comparar(ev) {
+  if (ev) ev.preventDefault();
+  $("error").classList.add("oculto");
+  if (!lugarElegido) { mostrarError("Elegí el lugar de la lista que aparece mientras escribís."); return; }
+  const fechas = ["fecha1", "fecha2", "fecha3"].map((id) => $(id).value).filter(Boolean);
+  if (!fechas.length) { mostrarError("Cargá al menos una fecha."); return; }
+  const boton = $("comparar");
+  boton.disabled = true; boton.textContent = "Mirando 30 años de cielo…";
+  try {
+    const datos = await bajarClima(lugarElegido.latitude, lugarElegido.longitude);
+    if (!lugarElegido.timezone && datos.timezone) lugarElegido.timezone = datos.timezone;
+    const filas = fechas.map((iso) => ({
+      iso, e: estadisticas(datos.daily, iso), c: cielo(iso, lugarElegido.latitude, lugarElegido.longitude),
+    }));
+    pintar(fechas, filas);
+    history.replaceState(null, "", linkCompartir(fechas));
+    $("resultado").scrollIntoView({ behavior: "smooth", block: "start" });
+  } catch (e) {
+    mostrarError(e.message || "Algo falló. Probá de nuevo.");
+  } finally {
+    boton.disabled = false; boton.textContent = "Comparar fechas";
+  }
+}
+function mostrarError(msg) { $("error").textContent = msg; $("error").classList.remove("oculto"); }
+
+// ---------- buscador de lugares ----------
+let temporizador = null, resultadosGeo = [];
+$("lugar").addEventListener("input", () => {
+  lugarElegido = null;
+  clearTimeout(temporizador);
+  const q = $("lugar").value.trim();
+  if (q.length < 3) { cerrarSugerencias(); return; }
+  temporizador = setTimeout(() => buscarLugar(q), 300);
+});
+async function buscarLugar(q) {
+  try {
+    const r = await fetch(`${API_GEO}?${new URLSearchParams({ name: q, count: 8, language: "es", format: "json" })}`);
+    const datos = await r.json();
+    resultadosGeo = (datos.results || []).sort((a, b) => (b.country_code === "AR") - (a.country_code === "AR"));
+    const ul = $("sugerencias");
+    if (!resultadosGeo.length) { ul.innerHTML = "<li><small>No encontramos ese lugar. Probá con el pueblo o la ciudad más cercana.</small></li>"; }
+    else ul.innerHTML = resultadosGeo.map((l, i) => `<li role="option" data-i="${i}">${escapar(l.name)} <small>${escapar([l.admin2, l.admin1, l.country].filter(Boolean).join(", "))}</small></li>`).join("");
+    ul.classList.remove("oculto"); $("lugar").setAttribute("aria-expanded", "true");
+  } catch { /* sin conexión: se reintenta al escribir */ }
+}
+$("sugerencias").addEventListener("click", (ev) => {
+  const li = ev.target.closest("li[data-i]"); if (!li) return;
+  elegirLugar(resultadosGeo[Number(li.dataset.i)]);
+});
+function elegirLugar(l) {
+  lugarElegido = l;
+  $("lugar").value = nombreDeLugar(l);
+  cerrarSugerencias();
+}
+function cerrarSugerencias() { $("sugerencias").classList.add("oculto"); $("lugar").setAttribute("aria-expanded", "false"); }
+document.addEventListener("click", (ev) => { if (!ev.target.closest(".campo")) cerrarSugerencias(); });
+
+$("formulario").addEventListener("submit", comparar);
+
+// ---------- abrir un link compartido ----------
+(function desdeLink() {
+  if (!location.hash) return;
+  const p = new URLSearchParams(location.hash.slice(1));
+  const lat = parseFloat(p.get("lat")), lon = parseFloat(p.get("lon"));
+  if (isNaN(lat) || isNaN(lon) || !p.get("fechas")) return;
+  elegirLugar({ name: p.get("lugar") || "el lugar elegido", admin1: p.get("region") || "", country: p.get("pais") || "",
+    latitude: lat, longitude: lon, timezone: p.get("tz") || "UTC" });
+  p.get("fechas").split(",").slice(0, 3).forEach((f, i) => { if (/^\d{4}-\d{2}-\d{2}$/.test(f)) $("fecha" + (i + 1)).value = f; });
+  comparar();
+})();
+
+// para pruebas
+window.__cielo = { estadisticas, cielo, horario, nombreFase, diaDelAnio };
+</script>
+</body>
+</html>
